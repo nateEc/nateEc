@@ -1,58 +1,75 @@
-<pre>
-      ___           ___           ___       ___       ___
-     /\__\         /\  \         /\__\     /\__\     /\  \
-    /:/  /        /::\  \       /:/  /    /:/  /    /::\  \
-   /:/__/        /:/\:\  \     /:/  /    /:/  /    /:/\:\  \
-  /::\  \ ___   /::\~\:\  \   /:/  /    /:/  /    /:/  \:\  \
- /:/\:\  /\__\ /:/\:\ \:\__\ /:/__/    /:/__/    /:/__/ \:\__\
- \/__\:\/:/  / \:\~\:\ \/__/ \:\  \    \:\  \    \:\  \ /:/  /
-      \::/  /   \:\ \:\__\    \:\  \    \:\  \    \:\  /:/  /
-      /:/  /     \:\ \/__/     \:\  \    \:\  \    \:\/:/  /
-     /:/  /       \:\__\        \:\__\    \:\__\    \::/  /
-     \/__/         \/__/         \/__/     \/__/     \/__/
-</pre>
+<a href="https://nateec.github.io/"><picture><source media="(max-width: 600px)" srcset="profile/hero-mobile.svg" /><img src="profile/hero.svg" width="100%" alt="Nathan Shan — AI Agent Engineer. Agents, beyond the demo." /></picture></a>
 
-## 👋 About Me
+<p align="center">
+  <a href="https://nateec.github.io/"><strong>Explore my work ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/yukun-shan-803a02225/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:yshan@bu.edu">Email</a>
+</p>
 
-![](https://komarev.com/ghpvc/?username=NateEc)
+I build **AI agents that work beyond the demo** — and the desktop, browser, and voice products around them. Boston University CS alumnus, currently building at **Visionflow AI**.
 
-I'm a Boston University Computer Science alumnus and an **AI Agent Engineer** building reliable agent systems and production-ready AI applications.
+## Selected work
 
-My work spans:
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nateec.github.io/case-studies/yt-dub-studio"><picture><source media="(prefers-reduced-motion: reduce)" srcset="profile/dub-studio-still.webp" /><img src="profile/dub-studio.gif" width="100%" alt="yt-dub-studio: a camera move over the real workspace screenshot, not a live interaction recording." /></picture></a>
+<h3>yt-dub-studio</h3>
+<p>From English video to Chinese dubbing, with source-voice synthesis and optional lip sync.</p>
+<p><a href="https://nateec.github.io/case-studies/yt-dub-studio"><strong>Watch the result ↗</strong></a> &nbsp; <a href="https://github.com/nateEc/yt-dub-studio">Code</a></p>
+<sub>Python · Whisper · CosyVoice · Demucs</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://nateec.github.io/case-studies/hipilot-desktop"><img src="profile/hipilot-card.svg" width="100%" alt="Real HiPilot Desktop workbench with agent conversation, tools and project context." /></a>
+<h3>HiPilot Desktop</h3>
+<p>An agent workbench built around project context, tool execution and reviewable delivery.</p>
+<p><a href="https://nateec.github.io/case-studies/hipilot-desktop"><strong>Inside the workbench ↗</strong></a></p>
+<sub>Electron · TypeScript · Codex app server</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/nateEc/Shortcutype"><img src="profile/shortcutype-card.svg" width="100%" alt="Actual Shortcutype interface: see an action, then press its keyboard shortcut." /></a>
+<h3>Shortcutype</h3>
+<p>Turn shortcuts into reflexes. Real key capture, hidden-answer recall and adaptive practice.</p>
+<p><a href="https://github.com/nateEc/Shortcutype"><strong>Explore the project ↗</strong></a></p>
+<sub>React · TypeScript · Local-first</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/nateEc/dsh-gitKraken"><img src="profile/git-workbench-card.svg" width="100%" alt="Actual DSH Git Workbench showing a Git history graph and changes." /></a>
+<h3>DSH Git Workbench</h3>
+<p>Make Git visible: history, changes, worktrees and recovery-safe operations in one place.</p>
+<p><a href="https://github.com/nateEc/dsh-gitKraken"><strong>Explore the workbench ↗</strong></a></p>
+<sub>React · TypeScript · Git DAG</sub>
+</td>
+</tr>
+</table>
 
-- **Agent systems:** orchestration, tool use, skills, context, and session management
-- **Reliability:** automated evaluation, regression testing, observability, and failure recovery
-- **AI applications:** voice-first products, browser agents, desktop apps, and full-stack delivery
-- **Engineering:** Python, TypeScript, FastAPI, React / React Native, Electron, PostgreSQL, and Redis
+<sub>Real application captures; the animated workspace preview is a camera move, not a live interaction recording. More: <a href="https://github.com/nateEc/candidate-intel-agent">Candidate Intel Agent</a> · <a href="https://github.com/nateEc/DataFlow">DataFlow</a>.</sub>
 
-- 📫 Reach me via email: [yshan@bu.edu](mailto:yshan@bu.edu)
+## Merged upstream
 
-### Open source
+<a href="https://github.com/xvirobotics/metabot/pulls?q=is%3Apr+author%3AnateEc+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="profile/metabot-mobile.svg" /><img src="profile/metabot.svg" width="49%" alt="MetaBot: 9 merged pull requests — runtime reliability, safety and developer setup." /></picture></a>
+<a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="profile/t3code-mobile.svg" /><img src="profile/t3code.svg" width="49%" alt="T3 Code: 11 merged pull requests — sessions, contracts and workbench behavior." /></picture></a>
 
-I contribute upstream fixes around reliability, security, and cross-platform desktop behavior.
+<sub>Verified on 2026-09-08. These two public upstreams only; private GitLab work is not included. Dots in the desktop view represent merged PRs. Click a card for the evidence.</sub>
 
-- **[MetaBot](https://github.com/xvirobotics/metabot)** — merged fixes across direct-message invariants, skill bundle safety, managed-file path traversal, and installer state.
-- **[t3code](https://github.com/pingdotgg/t3code)** — merged fixes for [stale OpenCode model restoration (#4095)](https://github.com/pingdotgg/t3code/pull/4095) and [Windows desktop scrollbar / resize-edge behavior (#4097)](https://github.com/pingdotgg/t3code/pull/4097).
+<details>
+<summary>A closer look at the fixes</summary>
 
-## Featured Projects
+- **MetaBot:** [reserve chats while tasks start](https://github.com/xvirobotics/metabot/pull/359), [verify Windows bridge startup](https://github.com/xvirobotics/metabot/pull/360), and [avoid replaying non-idempotent requests](https://github.com/xvirobotics/metabot/pull/357).
+- **T3 Code:** [bound persisted session lookups](https://github.com/pingdotgg/t3code/pull/8909), [accept CLI event origins](https://github.com/pingdotgg/t3code/pull/8905), and [preserve explicit preview URLs](https://github.com/pingdotgg/t3code/pull/8902).
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Shortcutype](https://github.com/nateEc/Shortcutype) | Local-first keyboard shortcut recall trainer with adaptive scheduling and accessible, keyboard-driven practice | TypeScript, React, Vitest |
-| [yt-dub-studio](https://github.com/nateEc/yt-dub-studio) | Local AI pipeline for English-to-Chinese video dubbing with source-voice synthesis and optional lip sync | Python, Whisper, CosyVoice, Demucs, Wav2Lip |
-| [candidate-intel-agent](https://github.com/nateEc/candidate-intel-agent) | Local-first recruiting browser agent and searchable talent index with explicit human confirmation boundaries | Python, FastAPI, PostgreSQL, pgvector |
-| [DataFlow](https://github.com/nateEc/DataFlow) | AI-native spreadsheet editor for creating templates, formulas, and structured data through natural language | TypeScript, React, Vite |
+</details>
 
-## Profile Stats
+## Engineering focus
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nateEc&theme=monokai" alt="Nathan Shan's GitHub profile summary" />
+<picture><source media="(max-width: 600px)" srcset="profile/focus-mobile.svg" /><img src="profile/focus.svg" width="100%" alt="Agents: tools, skills and context. Reliability: evaluation, regression and recovery. Products: desktop, browser and voice." /></picture>
 
-## Connect with me
+<p><code>Python</code> &nbsp; <code>TypeScript</code> &nbsp; <code>React</code> &nbsp; <code>Electron</code> &nbsp; <code>FastAPI</code> &nbsp; <code>PostgreSQL</code></p>
 
-[<img align="left" alt="Nathan Shan's portfolio" width="50px" src="https://www.pinclipart.com/picdir/big/98-989061_svg-link-clip-art-royalty-free-download-link.png" />][website]
-[<img align="left" alt="Nathan Shan on LinkedIn" width="50px" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" />][linkedin]
+<br />
 
-<br>
+<a href="https://nateec.github.io/play"><picture><source media="(max-width: 600px)" srcset="profile/play-mobile.svg" /><img src="profile/play.svg" width="100%" alt="Little Sunshine Snake — take a small break. Click to play, no sign-in needed." /></picture></a>
 
-[website]: https://nateec.github.io/
-[linkedin]: https://www.linkedin.com/in/yukun-shan-803a02225/
+<p align="center"><sub>Built with care. Open to a good engineering conversation. <a href="mailto:yshan@bu.edu">Say hello ↗</a></sub></p>

@@ -1,0 +1,8 @@
+{
+  "verifiedAt": "2026-09-08",
+  "scope": "Merged PRs authored by nateEc in these two public upstream repositories only",
+  "repositories": [
+    {"name": "MetaBot", "repo": "xvirobotics/metabot", "merged": 9, "focus": "Runtime, safety & setup", "accent": "#7ECBB9", "asset": "metabot"},
+    {"name": "T3 Code", "repo": "pingdotgg/t3code", "merged": 11, "focus": "Sessions, contracts & workbench", "accent": "#9AB7F0", "asset": "t3code"}
+  ]
+}
