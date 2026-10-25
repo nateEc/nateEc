@@ -23,13 +23,27 @@ writeFileSync(asset('hero.svg'), svg(1040,338,'Nathan Shan — AI agents beyond 
   [['TOOLS',40,c.mint],['CONTEXT',290,c.blue],['EVALUATION',540,c.gold],['PRODUCTS',800,c.white]].map(([label,x,color]) => `<circle cx="${x+6}" cy="302" r="5" fill="${color}"/>` + mono(x+24,307,label,color,14)).join('')
 ))
 const data = JSON.parse(readFileSync(asset('contributions.json'),'utf8'))
+const mergedTotal = data.repositories.reduce((sum,item)=>sum+item.merged,0)
+const openTotal = data.repositories.reduce((sum,item)=>sum+item.open,0)
+writeFileSync(asset('open-source.svg'),svg(1040,156,`${mergedTotal} merged PRs, ${openTotal} open PRs across ${data.repositories.length} public upstreams; verified ${data.verifiedAt}`,
+  rect(0,0,1040,156,c.ink,18)+mono(28,32,'OPEN SOURCE / VERIFIED '+data.verifiedAt,c.muted,12)+
+  `<path d="M327 58V130M691 58V130" stroke="#31505D"/>`+
+  text(25,115,68,String(mergedTotal),c.mint,'font-weight="700" letter-spacing="-3"')+text(121,108,23,'merged PRs',c.white)+
+  text(356,115,68,String(openTotal),c.gold,'font-weight="700" letter-spacing="-3"')+text(452,108,23,'open PRs',c.white)+
+  text(723,115,68,String(data.repositories.length),c.blue,'font-weight="700" letter-spacing="-3"')+text(785,108,23,'upstreams',c.white)
+))
+writeFileSync(asset('open-source-mobile.svg'),svg(520,244,`${mergedTotal} merged PRs, ${openTotal} open PRs across ${data.repositories.length} public upstreams`,
+  rect(0,0,520,244,c.ink,20)+mono(26,34,'OPEN SOURCE',c.mint,15)+mono(26,64,'VERIFIED '+data.verifiedAt,c.muted,12)+
+  [[26,mergedTotal,'MERGED PRS',c.mint],[208,openTotal,'OPEN PRS',c.gold],[396,data.repositories.length,'UPSTREAMS',c.blue]].map(([x,value,label,color])=>text(x,163,66,String(value),color,'font-weight="700"')+mono(x,205,label,c.muted,12)).join('')
+))
 for (const item of data.repositories) {
-  const dots = Array.from({length:item.merged},(_,i) => `<circle cx="${361+(i%4)*26}" cy="${77+Math.floor(i/4)*26}" r="6" fill="${item.accent}"/>`).join('')
-  writeFileSync(asset(`${item.asset}.svg`),svg(500,200,`${item.name}: ${item.merged} merged PRs as of ${data.verifiedAt}`,
-    rect(0,0,500,200,c.ink,18)+mono(26,35,item.name.toUpperCase(),item.accent,15)+
-    text(24,126,80,String(item.merged),c.white,'font-weight="700" letter-spacing="-4"')+
-    mono(item.merged>9?132:99,102,'MERGED',item.accent,13)+mono(item.merged>9?132:99,122,'PULL REQUESTS',c.muted,10)+
-    dots+`<path d="M26 150H474" stroke="#31505D"/>`+text(26,178,17,item.focus.replaceAll('&','&amp;'),c.muted)
+  const dots = Array.from({length:item.merged+item.open},(_,i) => `<circle data-state="${i<item.merged?'merged':'open'}" cx="${314+(i%8)*20}" cy="${66+Math.floor(i/8)*20}" r="5" ${i<item.merged?`fill="${item.accent}"`:`fill="none" stroke="${item.accent}" stroke-width="1.5"`}/>`).join('')
+  writeFileSync(asset(`${item.asset}.svg`),svg(500,250,`${item.name}: ${item.merged} merged, ${item.open} open pull requests as of ${data.verifiedAt}`,
+    rect(0,0,500,250,c.ink,18)+mono(26,35,item.name.toUpperCase(),item.accent,15)+
+    text(24,128,80,String(item.merged),c.white,'font-weight="700" letter-spacing="-4"')+
+    mono(item.merged>9?132:99,102,'MERGED',item.accent,13)+mono(item.merged>9?132:99,122,item.merged===1?'PULL REQUEST':'PULL REQUESTS',c.muted,10)+
+    text(26,169,20,`${item.open} open`,c.gold)+
+    dots+`<path d="M26 192H474" stroke="#31505D"/>`+text(26,222,17,item.focus.replaceAll('&','&amp;'),c.muted)
   ))
 }
 writeFileSync(asset('focus.svg'),svg(1040,155,'Agents, reliability and products',rect(0,0,1040,155,c.ink,18)+
@@ -56,9 +70,10 @@ writeFileSync(asset('hero-mobile.svg'),svg(520,320,'Nathan Shan — AI agents be
   `<path d="M26 248H494" stroke="#31505D"/>`+mono(26,283,'BUILD / VERIFY / SHIP',c.gold,17)
 ))
 for(const item of data.repositories){
-  writeFileSync(asset(`${item.asset}-mobile.svg`),svg(400,260,`${item.name}: ${item.merged} merged PRs`,
-    rect(0,0,400,260,c.ink,20)+text(24,48,29,item.name,item.accent,'font-weight="700"')+
-    text(22,157,94,String(item.merged),c.white,'font-weight="700"')+text(24,212,25,'Merged pull requests',c.muted)
+  writeFileSync(asset(`${item.asset}-mobile.svg`),svg(400,292,`${item.name}: ${item.merged} merged, ${item.open} open pull requests`,
+    rect(0,0,400,292,c.ink,20)+text(24,48,29,item.name,item.accent,'font-weight="700"')+
+    text(22,164,94,String(item.merged),c.white,'font-weight="700"')+text(170,136,24,'merged',c.muted)+
+    text(24,225,25,`${item.open} open PRs`,c.gold)+text(24,267,17,item.focus.replaceAll('&','&amp;'),c.muted)
   ))
 }
 const focusIcons=[`<circle cx="12" cy="6" r="4"/><circle cx="4" cy="25" r="4"/><circle cx="24" cy="25" r="4"/><path d="M10 10L5 21M14 10L22 21"/>`,`<path d="M2 16l8 8L27 5"/>`,`<rect x="1" y="2" width="28" height="23" rx="3"/><path d="M1 9h28"/>`]

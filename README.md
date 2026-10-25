@@ -47,18 +47,25 @@ I build **AI agents that work beyond the demo** — and the desktop, browser, an
 
 <sub>Real application captures; the animated workspace preview is a camera move, not a live interaction recording. More: <a href="https://github.com/nateEc/candidate-intel-agent">Candidate Intel Agent</a> · <a href="https://github.com/nateEc/DataFlow">DataFlow</a>.</sub>
 
-## Merged upstream
+## Open-source contributions
 
-<a href="https://github.com/xvirobotics/metabot/pulls?q=is%3Apr+author%3AnateEc+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="profile/metabot-mobile.svg" /><img src="profile/metabot.svg" width="49%" alt="MetaBot: 9 merged pull requests — runtime reliability, safety and developer setup." /></picture></a>
-<a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="profile/t3code-mobile.svg" /><img src="profile/t3code.svg" width="49%" alt="T3 Code: 11 merged pull requests — sessions, contracts and workbench behavior." /></picture></a>
+<picture><source media="(max-width: 600px)" srcset="profile/open-source-mobile.svg?v=20261025" /><img src="profile/open-source.svg?v=20261025" width="100%" alt="56 merged pull requests and 49 open pull requests across 4 public upstream projects. Verified October 25, 2026." /></picture>
 
-<sub>Verified on 2026-09-08. These two public upstreams only; private GitLab work is not included. Dots in the desktop view represent merged PRs. Click a card for the evidence.</sub>
+<a href="https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr+author%3AnateEc"><picture><source media="(max-width: 600px)" srcset="profile/teamai-cli-mobile.svg?v=20261025" /><img src="profile/teamai-cli.svg?v=20261025" width="49%" alt="TeamAI CLI: 32 merged pull requests and 13 open — hooks, configuration integrity and delivery workflows." /></picture></a>
+<a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc"><picture><source media="(max-width: 600px)" srcset="profile/t3code-mobile.svg?v=20261025" /><img src="profile/t3code.svg?v=20261025" width="49%" alt="T3 Code: 14 merged pull requests and 27 open — sessions, contracts and workbench behavior." /></picture></a>
+
+<a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AnateEc"><picture><source media="(max-width: 600px)" srcset="profile/hermes-agent-mobile.svg?v=20261025" /><img src="profile/hermes-agent.svg?v=20261025" width="49%" alt="Hermes Agent: 1 merged pull request and 9 open — gateway, desktop and tool policy." /></picture></a>
+<a href="https://github.com/xvirobotics/metabot/pulls?q=is%3Apr+author%3AnateEc"><picture><source media="(max-width: 600px)" srcset="profile/metabot-mobile.svg?v=20261025" /><img src="profile/metabot.svg?v=20261025" width="49%" alt="MetaBot: 9 merged pull requests and 0 open — runtime reliability, safety and developer setup." /></picture></a>
+
+<sub>Verified on 2026-10-25 · Four public upstreams. Filled dots = merged; outlined dots = open. Open PRs are not counted as accepted contributions. <a href="https://github.com/nateEc/nateEc/blob/main/profile/contributions.json">Full evidence snapshot ↗</a></sub>
 
 <details>
-<summary>A closer look at the fixes</summary>
+<summary>Recent merged work and ongoing contributions</summary>
 
+- **TeamAI CLI · 32 merged / 13 open:** accepted work includes [durable PR delivery](https://github.com/Tencent/teamai-cli/pull/1306), [installed OMP callbacks](https://github.com/Tencent/teamai-cli/pull/1372), and [CodeBuddy configuration homes](https://github.com/Tencent/teamai-cli/pull/1373). [Native Stop-reply scoring](https://github.com/Tencent/teamai-cli/pull/1374) remains open.
+- **T3 Code · 14 merged / 27 open:** accepted work includes [responsive usage controls](https://github.com/pingdotgg/t3code/pull/24123), [idle port-discovery overhead](https://github.com/pingdotgg/t3code/pull/20975), and [Azure review revision data](https://github.com/pingdotgg/t3code/pull/20977). [Codex run ownership](https://github.com/pingdotgg/t3code/pull/24736) and [ACP instruction receipts](https://github.com/pingdotgg/t3code/pull/24740) remain open.
+- **Hermes Agent · 1 merged / 9 open:** [SSH-backed workspace browsing](https://github.com/NousResearch/hermes-agent/pull/99538) is merged. [Delegated result delivery](https://github.com/NousResearch/hermes-agent/pull/140691), [container workspace validation](https://github.com/NousResearch/hermes-agent/pull/140703), and [per-turn terminal policy](https://github.com/NousResearch/hermes-agent/pull/140698) remain open.
 - **MetaBot:** [reserve chats while tasks start](https://github.com/xvirobotics/metabot/pull/359), [verify Windows bridge startup](https://github.com/xvirobotics/metabot/pull/360), and [avoid replaying non-idempotent requests](https://github.com/xvirobotics/metabot/pull/357).
-- **T3 Code:** [bound persisted session lookups](https://github.com/pingdotgg/t3code/pull/8909), [accept CLI event origins](https://github.com/pingdotgg/t3code/pull/8905), and [preserve explicit preview URLs](https://github.com/pingdotgg/t3code/pull/8902).
 
 </details>
 
