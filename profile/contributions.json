@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-27",
+  "verifiedAt": "2026-12-28",
   "year": 2026,
   "author": "nateEc",
   "scope": "Public pull requests opened in 2026 outside my own repositories. Project cards cover repositories with at least one open or merged PR. Drafts are a subset of open PRs. Closed unmerged submissions, issue comments and fork branches do not count toward either number.",
@@ -11,11 +11,11 @@
       "focus": "Updates, Git & keyboard shortcuts",
       "accent": "#9AB7F0",
       "asset": "t3code",
-      "merged": 23,
-      "open": 26,
+      "merged": 26,
+      "open": 23,
       "drafts": 0,
       "totalAuthored": 96,
-      "sourceQuery": "https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 66762,
@@ -23,9 +23,9 @@
           "url": "https://github.com/pingdotgg/t3code/pull/66762",
           "author": "nateEc",
           "createdAt": "2026-12-26T23:06:05Z",
-          "state": "open",
+          "state": "closed",
           "isDraft": false,
-          "mergedAt": null
+          "mergedAt": "2026-12-27T14:13:06Z"
         },
         {
           "number": 66760,
@@ -43,9 +43,9 @@
           "url": "https://github.com/pingdotgg/t3code/pull/66755",
           "author": "nateEc",
           "createdAt": "2026-12-26T22:48:39Z",
-          "state": "open",
+          "state": "closed",
           "isDraft": false,
-          "mergedAt": null
+          "mergedAt": "2026-12-27T13:33:45Z"
         },
         {
           "number": 66750,
@@ -93,9 +93,9 @@
           "url": "https://github.com/pingdotgg/t3code/pull/66718",
           "author": "nateEc",
           "createdAt": "2026-12-26T21:18:59Z",
-          "state": "open",
+          "state": "closed",
           "isDraft": false,
-          "mergedAt": null
+          "mergedAt": "2026-12-27T13:42:56Z"
         },
         {
           "number": 66714,
@@ -989,7 +989,7 @@
       "open": 17,
       "drafts": 0,
       "totalAuthored": 39,
-      "sourceQuery": "https://github.com/nexu-io/opentv/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/nexu-io/opentv/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 976,
@@ -1393,7 +1393,7 @@
       "open": 28,
       "drafts": 0,
       "totalAuthored": 30,
-      "sourceQuery": "https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 85927,
@@ -1707,7 +1707,7 @@
       "open": 0,
       "drafts": 0,
       "totalAuthored": 52,
-      "sourceQuery": "https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 1449,
@@ -2237,11 +2237,11 @@
       "focus": "Agent sessions & knowledge bases",
       "accent": "#B7C9FD",
       "asset": "cherry-studio",
-      "merged": 10,
-      "open": 11,
+      "merged": 14,
+      "open": 7,
       "drafts": 0,
       "totalAuthored": 21,
-      "sourceQuery": "https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 30498,
@@ -2419,9 +2419,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30474",
           "author": "nateEc",
           "createdAt": "2026-12-27T08:17:57Z",
-          "state": "open",
+          "state": "closed",
           "isDraft": false,
-          "mergedAt": null
+          "mergedAt": "2026-12-27T11:40:10Z"
         },
         {
           "number": 30473,
@@ -2429,9 +2429,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30473",
           "author": "nateEc",
           "createdAt": "2026-12-27T08:14:31Z",
-          "state": "open",
+          "state": "closed",
           "isDraft": false,
-          "mergedAt": null
+          "mergedAt": "2026-12-27T11:44:30Z"
         },
         {
           "number": 30472,
@@ -2439,9 +2439,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30472",
           "author": "nateEc",
           "createdAt": "2026-12-27T08:12:17Z",
-          "state": "open",
+          "state": "closed",
           "isDraft": false,
-          "mergedAt": null
+          "mergedAt": "2026-12-27T11:45:51Z"
         },
         {
           "number": 30469,
@@ -2449,9 +2449,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30469",
           "author": "nateEc",
           "createdAt": "2026-12-27T08:03:51Z",
-          "state": "open",
+          "state": "closed",
           "isDraft": false,
-          "mergedAt": null
+          "mergedAt": "2026-12-27T11:45:08Z"
         }
       ]
     },
@@ -2465,7 +2465,7 @@
       "open": 5,
       "drafts": 0,
       "totalAuthored": 5,
-      "sourceQuery": "https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 11073,
@@ -2529,7 +2529,7 @@
       "open": 30,
       "drafts": 0,
       "totalAuthored": 30,
-      "sourceQuery": "https://github.com/mui/material-ui/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/mui/material-ui/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 50297,
@@ -2843,7 +2843,7 @@
       "open": 30,
       "drafts": 0,
       "totalAuthored": 30,
-      "sourceQuery": "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 60409,
@@ -3157,7 +3157,7 @@
       "open": 30,
       "drafts": 0,
       "totalAuthored": 30,
-      "sourceQuery": "https://github.com/doocs/leetcode/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/doocs/leetcode/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 6443,
@@ -3471,7 +3471,7 @@
       "open": 30,
       "drafts": 0,
       "totalAuthored": 30,
-      "sourceQuery": "https://github.com/xmake-io/xmake-repo/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/xmake-io/xmake-repo/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 11624,
@@ -3785,7 +3785,7 @@
       "open": 3,
       "drafts": 0,
       "totalAuthored": 4,
-      "sourceQuery": "https://github.com/TheAlgorithms/Python/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/TheAlgorithms/Python/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 16033,
@@ -3839,7 +3839,7 @@
       "open": 8,
       "drafts": 0,
       "totalAuthored": 27,
-      "sourceQuery": "https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 140705,
@@ -4123,7 +4123,7 @@
       "open": 0,
       "drafts": 0,
       "totalAuthored": 9,
-      "sourceQuery": "https://github.com/xvirobotics/metabot/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/xvirobotics/metabot/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 361,
@@ -4227,7 +4227,7 @@
       "open": 4,
       "drafts": 0,
       "totalAuthored": 10,
-      "sourceQuery": "https://github.com/abus-aikorea/voice-pro/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/abus-aikorea/voice-pro/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 108,
@@ -4341,7 +4341,7 @@
       "open": 0,
       "drafts": 0,
       "totalAuthored": 1,
-      "sourceQuery": "https://github.com/0xsline/awesome-deepseek-harness/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "sourceQuery": "https://github.com/0xsline/awesome-deepseek-harness/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
       "pullRequests": [
         {
           "number": 562,
@@ -4354,12 +4354,1836 @@
           "mergedAt": "2026-09-04T13:53:19Z"
         }
       ]
+    },
+    {
+      "name": "Vega",
+      "repo": "vega/vega",
+      "focus": "Dot plot smoothing",
+      "accent": "#9AB7F0",
+      "asset": "vega",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/vega/vega/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 4588,
+          "title": "fix(vega-statistics): use updated stack heights when smoothing dot plots",
+          "url": "https://github.com/vega/vega/pull/4588",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T18:07:21Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Folium",
+      "repo": "python-visualization/folium",
+      "focus": "Four-corner map overlays",
+      "accent": "#7ECBB9",
+      "asset": "folium",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/python-visualization/folium/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 2525,
+          "title": "Position an ImageOverlay by its four corners",
+          "url": "https://github.com/python-visualization/folium/pull/2525",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T21:40:45Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "libgit2",
+      "repo": "libgit2/libgit2",
+      "focus": "Setting a remote’s default branch",
+      "accent": "#F4C965",
+      "asset": "libgit2",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/libgit2/libgit2/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 7651,
+          "title": "remote: add git_remote_set_head for named remotes",
+          "url": "https://github.com/libgit2/libgit2/pull/7651",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T21:31:02Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "uom",
+      "repo": "iliekturtles/uom",
+      "focus": "Archiving values with units",
+      "accent": "#9AB7F0",
+      "asset": "uom",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/iliekturtles/uom/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 576,
+          "title": "Support rkyv archives for quantities behind an optional feature",
+          "url": "https://github.com/iliekturtles/uom/pull/576",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T22:42:45Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Vega-Lite",
+      "repo": "vega/vega-lite",
+      "focus": "Shared step sizes when fitting axes",
+      "accent": "#7ECBB9",
+      "asset": "vega-lite",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/vega/vega-lite/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 10039,
+          "title": "fix: respect shared step sizes when fitting a single axis",
+          "url": "https://github.com/vega/vega-lite/pull/10039",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T17:07:37Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "visx",
+      "repo": "airbnb/visx",
+      "focus": "Tooltip placement after scrolling",
+      "accent": "#F4C965",
+      "asset": "visx",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/airbnb/visx/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 2065,
+          "title": "fix(tooltip): flip portal tooltips at the visible viewport edges after scrolling",
+          "url": "https://github.com/airbnb/visx/pull/2065",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T18:14:09Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "go-echarts",
+      "repo": "go-echarts/go-echarts",
+      "focus": "Responsive chart options",
+      "accent": "#9AB7F0",
+      "asset": "go-echarts",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/go-echarts/go-echarts/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 642,
+          "title": "feat(charts): support responsive ECharts media options",
+          "url": "https://github.com/go-echarts/go-echarts/pull/642",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T15:24:20Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Victory",
+      "repo": "FormidableLabs/victory",
+      "focus": "Pie geometry across themes",
+      "accent": "#7ECBB9",
+      "asset": "victory",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/FormidableLabs/victory/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 3178,
+          "title": "fix(victory-core): keep VictoryPie geometry stable across built-in themes",
+          "url": "https://github.com/FormidableLabs/victory/pull/3178",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T14:18:23Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "vis-timeline",
+      "repo": "visjs/vis-timeline",
+      "focus": "Native scrollbar drags",
+      "accent": "#F4C965",
+      "asset": "vis-timeline",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/visjs/vis-timeline/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 2235,
+          "title": "fix(timeline): keep native scrollbar drags out of group and timeline gestures",
+          "url": "https://github.com/visjs/vis-timeline/pull/2235",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T14:09:25Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "vis-network",
+      "repo": "visjs/vis-network",
+      "focus": "Centered image arrows",
+      "accent": "#9AB7F0",
+      "asset": "vis-network",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/visjs/vis-network/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 2664,
+          "title": "feat(edges): allow centered and upright image arrows",
+          "url": "https://github.com/visjs/vis-network/pull/2664",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T16:31:30Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "react-easy-crop",
+      "repo": "ValentinH/react-easy-crop",
+      "focus": "SVG crop alignment on export",
+      "accent": "#7ECBB9",
+      "asset": "react-easy-crop",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/ValentinH/react-easy-crop/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 675,
+          "title": "fix(examples): keep percentage-sized SVGs aligned when exporting a crop",
+          "url": "https://github.com/ValentinH/react-easy-crop/pull/675",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T14:24:35Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "React Confetti",
+      "repo": "alampros/react-confetti",
+      "focus": "Particle rotation and speed",
+      "accent": "#F4C965",
+      "asset": "react-confetti",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/alampros/react-confetti/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 187,
+          "title": "feat(particles): control rotation arc and speed",
+          "url": "https://github.com/alampros/react-confetti/pull/187",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T15:32:51Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "gift",
+      "repo": "disintegration/gift",
+      "focus": "Posterization with alpha preserved",
+      "accent": "#9AB7F0",
+      "asset": "gift",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/disintegration/gift/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 37,
+          "title": "feat(colors): add a Posterize filter that preserves alpha",
+          "url": "https://github.com/disintegration/gift/pull/37",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T20:35:13Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Imaging",
+      "repo": "disintegration/imaging",
+      "focus": "Horizontal and vertical image shears",
+      "accent": "#7ECBB9",
+      "asset": "imaging",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/disintegration/imaging/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 187,
+          "title": "Add horizontal and vertical image shears",
+          "url": "https://github.com/disintegration/imaging/pull/187",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T21:10:31Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "GeoPy",
+      "repo": "geopy/geopy",
+      "focus": "Addok geocoding and reverse lookup",
+      "accent": "#F4C965",
+      "asset": "geopy",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/geopy/geopy/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 653,
+          "title": "feat(geocoders): support search and reverse lookup on Addok instances",
+          "url": "https://github.com/geopy/geopy/pull/653",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T20:39:27Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "My Mind",
+      "repo": "ondras/my-mind",
+      "focus": "PNG and SVG export backgrounds",
+      "accent": "#9AB7F0",
+      "asset": "my-mind",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/ondras/my-mind/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 186,
+          "title": "Let users switch between transparent and white backgrounds for PNG and SVG exports",
+          "url": "https://github.com/ondras/my-mind/pull/186",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T22:00:55Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Tablesort",
+      "repo": "tristen/tablesort",
+      "focus": "Sorting rows with empty cells",
+      "accent": "#7ECBB9",
+      "asset": "tablesort",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/tristen/tablesort/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 283,
+          "title": "feat(sort): keep empty values first or last in both directions",
+          "url": "https://github.com/tristen/tablesort/pull/283",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T13:13:18Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Bootstrap Table",
+      "repo": "wenzhixin/bootstrap-table",
+      "focus": "Filters on fields with spaces",
+      "accent": "#F4C965",
+      "asset": "bootstrap-table",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/wenzhixin/bootstrap-table/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 8713,
+          "title": "fix(filter-control): match spaced field names without losing focus",
+          "url": "https://github.com/wenzhixin/bootstrap-table/pull/8713",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T13:21:41Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Primer React",
+      "repo": "primer/react",
+      "focus": "Saved pane widths after hydration",
+      "accent": "#9AB7F0",
+      "asset": "react",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/primer/react/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 9330,
+          "title": "Restore saved PageLayout pane and sidebar widths after hydration",
+          "url": "https://github.com/primer/react/pull/9330",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T13:42:02Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "React Virtuoso",
+      "repo": "petyosi/react-virtuoso",
+      "focus": "Horizontal scrolling and footers",
+      "accent": "#7ECBB9",
+      "asset": "react-virtuoso",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/petyosi/react-virtuoso/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1631,
+          "title": "fix(virtuoso): use the horizontal axis for window scrolling and footers",
+          "url": "https://github.com/petyosi/react-virtuoso/pull/1631",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T15:47:09Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Slack Export Viewer",
+      "repo": "hfaran/slack-export-viewer",
+      "focus": "Search across conversations",
+      "accent": "#F4C965",
+      "asset": "slack-export-viewer",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/hfaran/slack-export-viewer/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 268,
+          "title": "feat(viewer): search loaded conversations and jump to matching messages",
+          "url": "https://github.com/hfaran/slack-export-viewer/pull/268",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T13:27:39Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "JSON Editor",
+      "repo": "josdejong/jsoneditor",
+      "focus": "Quoted strings in the tree view",
+      "accent": "#9AB7F0",
+      "asset": "jsoneditor",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/josdejong/jsoneditor/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1812,
+          "title": "feat(tree): optionally show double quotes around string values",
+          "url": "https://github.com/josdejong/jsoneditor/pull/1812",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T13:31:07Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Kan",
+      "repo": "kanbn/kan",
+      "focus": "Text composition in checklists",
+      "accent": "#7ECBB9",
+      "asset": "kan",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/kanbn/kan/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 901,
+          "title": "fix: let the IME handle Enter and Escape in checklists",
+          "url": "https://github.com/kanbn/kan/pull/901",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T17:35:16Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Tabulator",
+      "repo": "tabulator-tables/tabulator",
+      "focus": "Select-all keyboard shortcuts",
+      "accent": "#F4C965",
+      "asset": "tabulator",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/tabulator-tables/tabulator/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 5076,
+          "title": "Add a configurable SelectRange action for Ctrl+A and Cmd+A",
+          "url": "https://github.com/tabulator-tables/tabulator/pull/5076",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T21:48:44Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "MobX Utils",
+      "repo": "mobxjs/mobx-utils",
+      "focus": "Changes to observable sets",
+      "accent": "#9AB7F0",
+      "asset": "mobx-utils",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/mobxjs/mobx-utils/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 344,
+          "title": "fix(deepObserve): observe changes to observable sets and their members",
+          "url": "https://github.com/mobxjs/mobx-utils/pull/344",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T16:49:07Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Runed",
+      "repo": "svecosystem/runed",
+      "focus": "Migrating persisted state",
+      "accent": "#7ECBB9",
+      "asset": "runed",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/svecosystem/runed/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 442,
+          "title": "feat(persisted-state): normalize and migrate stored values",
+          "url": "https://github.com/svecosystem/runed/pull/442",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T20:51:26Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Bootstrap Form",
+      "repo": "bootstrap-ruby/bootstrap_form",
+      "focus": "Translated form errors",
+      "accent": "#F4C965",
+      "asset": "bootstrap-form",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/bootstrap-ruby/bootstrap_form/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 810,
+          "title": "feat(validation): allow complete translated error messages via an opt-in prefix",
+          "url": "https://github.com/bootstrap-ruby/bootstrap_form/pull/810",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T20:13:29Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Chromiumoxide",
+      "repo": "mattsse/chromiumoxide",
+      "focus": "Select options by value",
+      "accent": "#9AB7F0",
+      "asset": "chromiumoxide",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/mattsse/chromiumoxide/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 349,
+          "title": "feat(element): select dropdown options by value from Page and Element",
+          "url": "https://github.com/mattsse/chromiumoxide/pull/349",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T22:05:47Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Glamour",
+      "repo": "charmbracelet/glamour",
+      "focus": "Optional Markdown footnotes",
+      "accent": "#7ECBB9",
+      "asset": "glamour",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/charmbracelet/glamour/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 695,
+          "title": "feat: add opt-in rendering for Markdown footnotes",
+          "url": "https://github.com/charmbracelet/glamour/pull/695",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T12:49:09Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Fang",
+      "repo": "charmbracelet/fang",
+      "focus": "Help text in narrow terminals",
+      "accent": "#F4C965",
+      "asset": "fang",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/charmbracelet/fang/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 119,
+          "title": "fix: wrap help rows at the detected terminal width",
+          "url": "https://github.com/charmbracelet/fang/pull/119",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T12:54:49Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Gum",
+      "repo": "charmbracelet/gum",
+      "focus": "Marked rows after filtering",
+      "accent": "#9AB7F0",
+      "asset": "gum",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/charmbracelet/gum/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1222,
+          "title": "feat(filter): limit marked output to the final matches on request",
+          "url": "https://github.com/charmbracelet/gum/pull/1222",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T13:59:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Progressbar",
+      "repo": "schollz/progressbar",
+      "focus": "Single-line progress in narrow terminals",
+      "accent": "#7ECBB9",
+      "asset": "progressbar",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/schollz/progressbar/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 261,
+          "title": "fix: keep determinate progress on one line in narrow terminals",
+          "url": "https://github.com/schollz/progressbar/pull/261",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T14:48:09Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Kingpin",
+      "repo": "alecthomas/kingpin",
+      "focus": "Separators for environment defaults",
+      "accent": "#F4C965",
+      "asset": "kingpin",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/alecthomas/kingpin/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 380,
+          "title": "feat(envar): allow per-flag and per-argument separators for environment defaults",
+          "url": "https://github.com/alecthomas/kingpin/pull/380",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T18:28:56Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "McFly",
+      "repo": "cantino/mcfly",
+      "focus": "Keyboard navigation in search",
+      "accent": "#9AB7F0",
+      "asset": "mcfly",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/cantino/mcfly/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 512,
+          "title": "feat(search): make Tab and Shift+Tab cycle through results on request",
+          "url": "https://github.com/cantino/mcfly/pull/512",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T18:39:22Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "gping",
+      "repo": "orf/gping",
+      "focus": "Session statistics beside the graph",
+      "accent": "#7ECBB9",
+      "asset": "gping",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/orf/gping/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 617,
+          "title": "feat: add opt-in session statistics alongside the rolling graph",
+          "url": "https://github.com/orf/gping/pull/617",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T19:20:53Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Maid",
+      "repo": "maid/maid",
+      "focus": "Log destinations for file cleanup",
+      "accent": "#F4C965",
+      "asset": "maid",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/maid/maid/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 373,
+          "title": "feat(cli): Allow selecting a log file or stdout for clean and daemon",
+          "url": "https://github.com/maid/maid/pull/373",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T20:20:51Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Timetrap",
+      "repo": "samg/timetrap",
+      "focus": "Time entry shortcuts",
+      "accent": "#9AB7F0",
+      "asset": "timetrap",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/samg/timetrap/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 226,
+          "title": "feat(cli): accept --in and --out as time aliases for edit",
+          "url": "https://github.com/samg/timetrap/pull/226",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T20:30:13Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "cargo-bundle",
+      "repo": "burtonageo/cargo-bundle",
+      "focus": "Shell completion scripts",
+      "accent": "#7ECBB9",
+      "asset": "cargo-bundle",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/burtonageo/cargo-bundle/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 255,
+          "title": "Add --completions for Bash, Elvish, Fish, Nushell, PowerShell and Zsh",
+          "url": "https://github.com/burtonageo/cargo-bundle/pull/255",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T22:32:43Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "go-yaml",
+      "repo": "goccy/go-yaml",
+      "focus": "Single quotes and escape sequences",
+      "accent": "#F4C965",
+      "asset": "go-yaml",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/goccy/go-yaml/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1061,
+          "title": "fix(encoder): preserve escape-sensitive strings with UseSingleQuote",
+          "url": "https://github.com/goccy/go-yaml/pull/1061",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T12:58:22Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "gofeed",
+      "repo": "mmcdole/gofeed",
+      "focus": "Whitespace in Atom feeds",
+      "accent": "#9AB7F0",
+      "asset": "gofeed",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/mmcdole/gofeed/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 444,
+          "title": "fix(atom): honor xml:space for inline text media",
+          "url": "https://github.com/mmcdole/gofeed/pull/444",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T13:47:56Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "msgp",
+      "repo": "tinylib/msgp",
+      "focus": "Tuple declarations in Go comments",
+      "accent": "#7ECBB9",
+      "asset": "msgp",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/tinylib/msgp/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 489,
+          "title": "feat(parse): infer tuple targets from type declaration comments",
+          "url": "https://github.com/tinylib/msgp/pull/489",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T15:23:33Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Sonic",
+      "repo": "bytedance/sonic",
+      "focus": "Copy a JSON field without its parent",
+      "accent": "#F4C965",
+      "asset": "sonic",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/bytedance/sonic/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1046,
+          "title": "feat(ast): add Node.CopyString to keep a field without retaining its parent",
+          "url": "https://github.com/bytedance/sonic/pull/1046",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T17:59:41Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Knex",
+      "repo": "knex/knex",
+      "focus": "Object filters for SQL lists",
+      "accent": "#9AB7F0",
+      "asset": "knex",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/knex/knex/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 6656,
+          "title": "feat(query): support object filters in whereIn and whereNotIn",
+          "url": "https://github.com/knex/knex/pull/6656",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T16:55:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Gormigrate",
+      "repo": "go-gormigrate/gormigrate",
+      "focus": "Applied and pending migrations",
+      "accent": "#7ECBB9",
+      "asset": "gormigrate",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/go-gormigrate/gormigrate/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 239,
+          "title": "feat: list applied and pending migrations without running callbacks",
+          "url": "https://github.com/go-gormigrate/gormigrate/pull/239",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T17:46:27Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "SQLBoiler",
+      "repo": "aarondl/sqlboiler",
+      "focus": "SQLite time columns",
+      "accent": "#F4C965",
+      "asset": "sqlboiler",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/aarondl/sqlboiler/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1491,
+          "title": "fix(sqlite3): generate working automatic timestamps for TIME columns",
+          "url": "https://github.com/aarondl/sqlboiler/pull/1491",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T18:52:16Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "AlaSQL",
+      "repo": "AlaSQL/alasql",
+      "focus": "Column names in joins on views",
+      "accent": "#9AB7F0",
+      "asset": "alasql",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/AlaSQL/alasql/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 3397,
+          "title": "Resolve the output columns of views in NATURAL JOIN to close #3388",
+          "url": "https://github.com/AlaSQL/alasql/pull/3397",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T18:58:09Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "dry-validation",
+      "repo": "dry-rb/dry-validation",
+      "focus": "Error paths for list members",
+      "accent": "#7ECBB9",
+      "asset": "dry-validation",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/dry-rb/dry-validation/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 758,
+          "title": "Support member paths like contacts[].email in Rule#each",
+          "url": "https://github.com/dry-rb/dry-validation/pull/758",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T19:02:04Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Closure Tree",
+      "repo": "ClosureTree/closure_tree",
+      "focus": "Root lookup before saving",
+      "accent": "#F4C965",
+      "asset": "closure-tree",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/ClosureTree/closure_tree/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 513,
+          "title": "fix(model): find the root of a new node through its assigned parents",
+          "url": "https://github.com/ClosureTree/closure_tree/pull/513",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T19:47:17Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "VitePress",
+      "repo": "vuejs/vitepress",
+      "focus": "Line numbers in code diffs",
+      "accent": "#9AB7F0",
+      "asset": "vitepress",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/vuejs/vitepress/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 5643,
+          "title": "fix(markdown): skip removed lines when numbering code blocks",
+          "url": "https://github.com/vuejs/vitepress/pull/5643",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T13:09:02Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "pdfminer.six",
+      "repo": "pdfminer/pdfminer.six",
+      "focus": "Text outside PDF clipping paths",
+      "accent": "#7ECBB9",
+      "asset": "pdfminer-six",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/pdfminer/pdfminer.six/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1382,
+          "title": "feat(layout): optionally exclude text outside PDF clipping paths",
+          "url": "https://github.com/pdfminer/pdfminer.six/pull/1382",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T15:00:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "opentype.js",
+      "repo": "opentypejs/opentype.js",
+      "focus": "Stylistic sets and small caps",
+      "accent": "#F4C965",
+      "asset": "opentype-js",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/opentypejs/opentype.js/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 919,
+          "title": "Enable Latin stylistic sets and small caps in glyph rendering",
+          "url": "https://github.com/opentypejs/opentype.js/pull/919",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T16:21:17Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "PDF Arranger",
+      "repo": "pdfarranger/pdfarranger",
+      "focus": "Export pages in groups",
+      "accent": "#9AB7F0",
+      "asset": "pdfarranger",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/pdfarranger/pdfarranger/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1499,
+          "title": "Allow exporting all or selected pages in groups of N",
+          "url": "https://github.com/pdfarranger/pdfarranger/pull/1499",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T16:42:51Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Diffy",
+      "repo": "samg/diffy",
+      "focus": "Newline markers in diffs",
+      "accent": "#7ECBB9",
+      "asset": "diffy",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/samg/diffy/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 129,
+          "title": "feat: optionally hide missing newline markers in unified diffs",
+          "url": "https://github.com/samg/diffy/pull/129",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T17:11:26Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Linkify",
+      "repo": "nfrasser/linkifyjs",
+      "focus": "Links split across HTML tags",
+      "accent": "#F4C965",
+      "asset": "linkifyjs",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/nfrasser/linkifyjs/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 600,
+          "title": "feat(html): recognize links split across inline formatting tags",
+          "url": "https://github.com/nfrasser/linkifyjs/pull/600",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T19:10:38Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Prawn",
+      "repo": "prawnpdf/prawn",
+      "focus": "Color profiles in embedded images",
+      "accent": "#9AB7F0",
+      "asset": "prawn",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/prawnpdf/prawn/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1423,
+          "title": "Preserve embedded ICC profiles in JPEG and PNG images",
+          "url": "https://github.com/prawnpdf/prawn/pull/1423",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T19:16:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "node-qrcode",
+      "repo": "soldair/node-qrcode",
+      "focus": "Gap-free SVG output",
+      "accent": "#7ECBB9",
+      "asset": "node-qrcode",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/soldair/node-qrcode/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 424,
+          "title": "feat(svg): offer a continuous fill path for viewers that leave gaps between rows",
+          "url": "https://github.com/soldair/node-qrcode/pull/424",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T19:28:38Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "jsdiff",
+      "repo": "kpdecker/jsdiff",
+      "focus": "Word diffs that ignore punctuation",
+      "accent": "#F4C965",
+      "asset": "jsdiff",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/kpdecker/jsdiff/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 793,
+          "title": "Add an ignorePunctuation option to diffWords",
+          "url": "https://github.com/kpdecker/jsdiff/pull/793",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T19:40:05Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "html2text",
+      "repo": "Alir3z4/html2text",
+      "focus": "Embedded TeX in MathML",
+      "accent": "#9AB7F0",
+      "asset": "html2text",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/Alir3z4/html2text/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 502,
+          "title": "feat: preserve embedded TeX in MathML with --mathml",
+          "url": "https://github.com/Alir3z4/html2text/pull/502",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T21:00:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Rope",
+      "repo": "python-rope/rope",
+      "focus": "Renaming across namespace packages",
+      "accent": "#7ECBB9",
+      "asset": "rope",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/python-rope/rope/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 1111,
+          "title": "Resolve sibling namespace imports during hierarchy renames",
+          "url": "https://github.com/python-rope/rope/pull/1111",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T13:55:10Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "pkgroll",
+      "repo": "privatenumber/pkgroll",
+      "focus": "Bundle size reporting",
+      "accent": "#F4C965",
+      "asset": "pkgroll",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/privatenumber/pkgroll/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 179,
+          "title": "feat(cli): report emitted file sizes with --size",
+          "url": "https://github.com/privatenumber/pkgroll/pull/179",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T15:38:58Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "ESLint Import",
+      "repo": "import-js/eslint-plugin-import",
+      "focus": "Comments on sorted imports",
+      "accent": "#9AB7F0",
+      "asset": "eslint-plugin-import",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/import-js/eslint-plugin-import/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 3343,
+          "title": "[Fix] `order`: keep end-of-line comments with named imports and exports",
+          "url": "https://github.com/import-js/eslint-plugin-import/pull/3343",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T16:12:05Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "pydeps",
+      "repo": "thebjorn/pydeps",
+      "focus": "Mermaid dependency graphs",
+      "accent": "#7ECBB9",
+      "asset": "pydeps",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/thebjorn/pydeps/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 311,
+          "title": "feat: export dependency graphs as Mermaid and fenced Markdown",
+          "url": "https://github.com/thebjorn/pydeps/pull/311",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T17:53:17Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Source Map Support",
+      "repo": "evanw/node-source-map-support",
+      "focus": "Compressed source maps in Node",
+      "accent": "#F4C965",
+      "asset": "node-source-map-support",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/evanw/node-source-map-support/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 347,
+          "title": "Read gzip-compressed source maps from disk in Node",
+          "url": "https://github.com/evanw/node-source-map-support/pull/347",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T21:15:59Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "cargo-outdated",
+      "repo": "kbknapp/cargo-outdated",
+      "focus": "Development-only dependencies",
+      "accent": "#9AB7F0",
+      "asset": "cargo-outdated",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/kbknapp/cargo-outdated/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 463,
+          "title": "feat(cli): exclude development-only dependency paths from outdated reports",
+          "url": "https://github.com/kbknapp/cargo-outdated/pull/463",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T22:10:16Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "pdoc",
+      "repo": "mitmproxy/pdoc",
+      "focus": "Links to Python objects",
+      "accent": "#7ECBB9",
+      "asset": "pdoc",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/mitmproxy/pdoc/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 925,
+          "title": "Render [label][identifier] links to documented Python objects",
+          "url": "https://github.com/mitmproxy/pdoc/pull/925",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T22:15:08Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Gortex",
+      "repo": "zzet/gortex",
+      "focus": "Resolving names across imports",
+      "accent": "#F4C965",
+      "asset": "gortex",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/zzet/gortex/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 3402,
+          "title": "fix(indexer): use imports to disambiguate same-named parents and overrides",
+          "url": "https://github.com/zzet/gortex/pull/3402",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T22:22:56Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Peekaping",
+      "repo": "0xfurai/peekaping",
+      "focus": "Notification events per channel",
+      "accent": "#9AB7F0",
+      "asset": "peekaping",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/0xfurai/peekaping/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 799,
+          "title": "feat(notifications): choose which events each channel receives",
+          "url": "https://github.com/0xfurai/peekaping/pull/799",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T14:41:46Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "node-config",
+      "repo": "node-config/node-config",
+      "focus": "Missing environment variable names",
+      "accent": "#7ECBB9",
+      "asset": "node-config",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/node-config/node-config/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 947,
+          "title": "feat: expose the mapped environment variable on missing configuration errors",
+          "url": "https://github.com/node-config/node-config/pull/947",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T16:00:37Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "webhook",
+      "repo": "adnanh/webhook",
+      "focus": "Separate stderr from HTTP responses",
+      "accent": "#F4C965",
+      "asset": "webhook",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/adnanh/webhook/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 783,
+          "title": "feat: allow a hook to keep stderr out of the HTTP response",
+          "url": "https://github.com/adnanh/webhook/pull/783",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T17:41:08Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Responses",
+      "repo": "getsentry/responses",
+      "focus": "URL regex matches in callbacks",
+      "accent": "#9AB7F0",
+      "asset": "responses",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/getsentry/responses/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 861,
+          "title": "feat(callback): expose the selected URL regex match to callbacks",
+          "url": "https://github.com/getsentry/responses/pull/861",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T18:23:30Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Rollout",
+      "repo": "fetlife/rollout",
+      "focus": "Read-only checks for stale flags",
+      "accent": "#7ECBB9",
+      "asset": "rollout",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/fetlife/rollout/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 209,
+          "title": "Add a read-only Rollout#stale query for settled features",
+          "url": "https://github.com/fetlife/rollout/pull/209",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T21:06:03Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "env-cmd",
+      "repo": "toddbluhm/env-cmd",
+      "focus": "In-process environment variables",
+      "accent": "#F4C965",
+      "asset": "env-cmd",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/toddbluhm/env-cmd/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 456,
+          "title": "feat(api): load variables into the current process with SetEnvVars",
+          "url": "https://github.com/toddbluhm/env-cmd/pull/456",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T21:56:39Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Supercronic",
+      "repo": "aptible/supercronic",
+      "focus": "Selected fields in JSON logs",
+      "accent": "#9AB7F0",
+      "asset": "supercronic",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/aptible/supercronic/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 256,
+          "title": "Add repeatable -log-metadata for selected environment fields in JSON logs",
+          "url": "https://github.com/aptible/supercronic/pull/256",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T22:24:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Papermill",
+      "repo": "nteract/papermill",
+      "focus": "Optional notebook widget state",
+      "accent": "#7ECBB9",
+      "asset": "papermill",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/nteract/papermill/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 922,
+          "title": "feat(execute): let users omit saved Jupyter widget state",
+          "url": "https://github.com/nteract/papermill/pull/922",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T15:21:29Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Autograd",
+      "repo": "HIPS/autograd",
+      "focus": "Gradients in linear algebra and FFTs",
+      "accent": "#F4C965",
+      "asset": "autograd",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/HIPS/autograd/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 921,
+          "title": "fix: preserve gradients through the Array API linalg and fft namespaces",
+          "url": "https://github.com/HIPS/autograd/pull/921",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T17:22:43Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Graph",
+      "repo": "dominikbraun/graph",
+      "focus": "Eulerian paths and circuits",
+      "accent": "#9AB7F0",
+      "asset": "graph",
+      "merged": 0,
+      "open": 1,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/dominikbraun/graph/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28",
+      "pullRequests": [
+        {
+          "number": 190,
+          "title": "feat(graph): find Eulerian paths and circuits in directed and undirected graphs",
+          "url": "https://github.com/dominikbraun/graph/pull/190",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T20:46:02Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
     }
   ],
   "yearTotals": {
-    "totalAuthored": 422,
-    "merged": 111,
-    "open": 222,
+    "totalAuthored": 498,
+    "merged": 118,
+    "open": 291,
     "drafts": 0,
     "closedUnmerged": 89
   },
@@ -4367,12 +6191,12 @@
     {
       "repo": "anomalyco/opencode",
       "closedUnmerged": 3,
-      "sourceQuery": "https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"
+      "sourceQuery": "https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28"
     },
     {
       "repo": "sohzm/cheating-daddy",
       "closedUnmerged": 5,
-      "sourceQuery": "https://github.com/sohzm/cheating-daddy/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"
+      "sourceQuery": "https://github.com/sohzm/cheating-daddy/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-28"
     }
   ]
 }
