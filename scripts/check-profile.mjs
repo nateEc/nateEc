@@ -72,12 +72,16 @@ for (const repo of data.closedOnlyRepositories) {
   counts.closedUnmerged += repo.closedUnmerged
 }
 assert.deepEqual(counts, data.yearTotals, 'Annual totals must match project evidence')
+assert(readme.includes(`I opened ${counts.totalAuthored} public PRs outside my own repositories in ${data.year}.`), 'Annual PR count is stale')
 for (const [url] of readme.matchAll(/https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/pull\/\d+/g)) {
   assert(links.has(url), `Missing evidence for linked PR ${url}`)
 }
-const headline = `${counts.merged} merged pull requests and ${counts.open} open pull requests across ${data.repositories.length} public projects in ${data.year}. Open includes ${counts.drafts} drafts.`
+const headline = `${counts.merged} merged pull requests and ${counts.open} open pull requests across ${data.repositories.length} public projects in ${data.year}.` + (counts.drafts ? ` Open includes ${counts.drafts} drafts.` : '')
 assert(readme.includes(`alt="${headline}"`), 'Summary alt text must match the snapshot')
-assert(readme.includes(`Of ${counts.open} open PRs, ${counts.open - counts.drafts} are ready for review and ${counts.drafts} are drafts.`), 'Draft disclosure is stale')
+const reviewStatus = counts.drafts
+  ? `Of ${counts.open} open PRs, ${counts.open - counts.drafts} are ready for review and ${counts.drafts} are drafts.`
+  : `All ${counts.open} open PRs are ready for review.`
+assert(readme.includes(reviewStatus), 'Draft disclosure is stale')
 assert(readme.includes(`The ${counts.closedUnmerged} PRs closed without a merge`), 'Closed count is stale')
 for (const suffix of ['', '-mobile']) {
   const path = `profile/open-source${suffix}.svg`

@@ -11,8 +11,8 @@
       "focus": "Updates, Git & keyboard shortcuts",
       "accent": "#9AB7F0",
       "asset": "t3code",
-      "merged": 22,
-      "open": 27,
+      "merged": 23,
+      "open": 26,
       "drafts": 0,
       "totalAuthored": 96,
       "sourceQuery": "https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
@@ -233,9 +233,9 @@
           "url": "https://github.com/pingdotgg/t3code/pull/66628",
           "author": "nateEc",
           "createdAt": "2026-12-26T18:36:18Z",
-          "state": "open",
+          "state": "closed",
           "isDraft": false,
-          "mergedAt": null
+          "mergedAt": "2026-12-27T10:54:10Z"
         },
         {
           "number": 66625,
@@ -2237,9 +2237,9 @@
       "focus": "Agent sessions & knowledge bases",
       "accent": "#B7C9FD",
       "asset": "cherry-studio",
-      "merged": 0,
-      "open": 21,
-      "drafts": 21,
+      "merged": 10,
+      "open": 11,
+      "drafts": 0,
       "totalAuthored": 21,
       "sourceQuery": "https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
       "pullRequests": [
@@ -2249,9 +2249,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30498",
           "author": "nateEc",
           "createdAt": "2026-12-27T09:45:43Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:39:18Z"
         },
         {
           "number": 30497,
@@ -2259,9 +2259,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30497",
           "author": "nateEc",
           "createdAt": "2026-12-27T09:40:34Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:43:42Z"
         },
         {
           "number": 30495,
@@ -2269,9 +2269,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30495",
           "author": "nateEc",
           "createdAt": "2026-12-27T09:36:49Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:46:31Z"
         },
         {
           "number": 30493,
@@ -2280,7 +2280,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T09:31:48Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2289,9 +2289,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30491",
           "author": "nateEc",
           "createdAt": "2026-12-27T09:28:43Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:42:41Z"
         },
         {
           "number": 30488,
@@ -2300,7 +2300,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T09:23:28Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2309,9 +2309,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30487",
           "author": "nateEc",
           "createdAt": "2026-12-27T09:17:25Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:39:57Z"
         },
         {
           "number": 30485,
@@ -2320,7 +2320,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T09:13:27Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2330,7 +2330,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T09:09:23Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2339,9 +2339,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30483",
           "author": "nateEc",
           "createdAt": "2026-12-27T09:02:12Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:41:16Z"
         },
         {
           "number": 30482,
@@ -2350,7 +2350,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T08:58:34Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2360,7 +2360,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T08:51:58Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2369,9 +2369,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30480",
           "author": "nateEc",
           "createdAt": "2026-12-27T08:48:52Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:41:58Z"
         },
         {
           "number": 30479,
@@ -2379,9 +2379,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30479",
           "author": "nateEc",
           "createdAt": "2026-12-27T08:45:06Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:40:36Z"
         },
         {
           "number": 30478,
@@ -2389,9 +2389,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30478",
           "author": "nateEc",
           "createdAt": "2026-12-27T08:41:25Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:47:13Z"
         },
         {
           "number": 30477,
@@ -2399,9 +2399,9 @@
           "url": "https://github.com/CherryHQ/cherry-studio/pull/30477",
           "author": "nateEc",
           "createdAt": "2026-12-27T08:38:03Z",
-          "state": "open",
-          "isDraft": true,
-          "mergedAt": null
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T10:48:39Z"
         },
         {
           "number": 30476,
@@ -2410,7 +2410,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T08:32:59Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2420,7 +2420,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T08:17:57Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2430,7 +2430,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T08:14:31Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2440,7 +2440,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T08:12:17Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -2450,7 +2450,7 @@
           "author": "nateEc",
           "createdAt": "2026-12-27T08:03:51Z",
           "state": "open",
-          "isDraft": true,
+          "isDraft": false,
           "mergedAt": null
         }
       ]
@@ -2513,6 +2513,1316 @@
           "url": "https://github.com/heygen-com/hyperframes/pull/11068",
           "author": "nateEc",
           "createdAt": "2026-12-27T08:04:01Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Material UI",
+      "repo": "mui/material-ui",
+      "focus": "Keyboard focus & touch gestures",
+      "accent": "#9AB7F0",
+      "asset": "material-ui",
+      "merged": 0,
+      "open": 30,
+      "drafts": 0,
+      "totalAuthored": 30,
+      "sourceQuery": "https://github.com/mui/material-ui/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 50297,
+          "title": "[utils][usePreviousProps] Cover prop replacement and remounting",
+          "url": "https://github.com/mui/material-ui/pull/50297",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:06:27Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50296,
+          "title": "[utils][debounce] Exercise rescheduling and reuse after cancellation",
+          "url": "https://github.com/mui/material-ui/pull/50296",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:05:30Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50295,
+          "title": "[material-ui][useScrollTrigger] Reset hysteresis when changing scroll targets",
+          "url": "https://github.com/mui/material-ui/pull/50295",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:04:33Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50294,
+          "title": "[material-ui][SwipeableDrawer] Release the gesture on touchcancel",
+          "url": "https://github.com/mui/material-ui/pull/50294",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:03:36Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50293,
+          "title": "[material-ui][ClickAwayListener] Keep touch movement local to one gesture",
+          "url": "https://github.com/mui/material-ui/pull/50293",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:02:40Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50292,
+          "title": "[material-ui][Tooltip] Ignore Escape while an input method is composing",
+          "url": "https://github.com/mui/material-ui/pull/50292",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:02:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50291,
+          "title": "[material-ui][TextField] Link zero-valued labels and helper text to the input",
+          "url": "https://github.com/mui/material-ui/pull/50291",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:01:08Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50290,
+          "title": "[material-ui][Select] Keep the popup closed for IME confirmation keys",
+          "url": "https://github.com/mui/material-ui/pull/50290",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:00:07Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50289,
+          "title": "[material-ui][RadioGroup] Limit imperative focus to enabled radio inputs",
+          "url": "https://github.com/mui/material-ui/pull/50289",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:59:06Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50288,
+          "title": "[material-ui][Popover] Track scrolling in the anchor window when scroll lock is disabled",
+          "url": "https://github.com/mui/material-ui/pull/50288",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:58:05Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50287,
+          "title": "[material-ui][MenuList] Leave consumed keystrokes out of typeahead",
+          "url": "https://github.com/mui/material-ui/pull/50287",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:57:03Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50286,
+          "title": "[system] Keep memoized numeric and string keys distinct",
+          "url": "https://github.com/mui/material-ui/pull/50286",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:56:01Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50285,
+          "title": "[system] Convert HSL hue angles to degrees before RGB conversion",
+          "url": "https://github.com/mui/material-ui/pull/50285",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:54:59Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50284,
+          "title": "[material-ui][SpeedDial] Respect canceled navigation and Escape events",
+          "url": "https://github.com/mui/material-ui/pull/50284",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:53:57Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50283,
+          "title": "[material-ui][Avatar] Match responsive image selection in the loading probe",
+          "url": "https://github.com/mui/material-ui/pull/50283",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:52:56Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50282,
+          "title": "[utils] Refresh useLocalStorageState after a cross-tab clear",
+          "url": "https://github.com/mui/material-ui/pull/50282",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:52:34Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50281,
+          "title": "[material-ui][Snackbar] Start auto-hide when an open snackbar gains an onClose handler",
+          "url": "https://github.com/mui/material-ui/pull/50281",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:51:26Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50280,
+          "title": "[utils] Compare only own enumerable keys in fastObjectShallowCompare",
+          "url": "https://github.com/mui/material-ui/pull/50280",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:50:19Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50279,
+          "title": "[utils] Replace existing objects with Date and RegExp values in fastDeepAssign",
+          "url": "https://github.com/mui/material-ui/pull/50279",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:49:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50278,
+          "title": "[material-ui][Breadcrumbs] Restore focus after expanded links mount",
+          "url": "https://github.com/mui/material-ui/pull/50278",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:48:04Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50277,
+          "title": "[material-ui][Tab] Retain icon spacing when a numeric label reaches zero",
+          "url": "https://github.com/mui/material-ui/pull/50277",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:47:39Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50276,
+          "title": "[material-ui][StepLabel] Respect zero-based step numbers in icons and labels",
+          "url": "https://github.com/mui/material-ui/pull/50276",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:46:03Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50275,
+          "title": "[material-ui][Skeleton] Respect explicit zero dimensions when inferring size from children",
+          "url": "https://github.com/mui/material-ui/pull/50275",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:44:27Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50274,
+          "title": "[material-ui][ListItemText] Preserve multiline layout when a count reaches zero",
+          "url": "https://github.com/mui/material-ui/pull/50274",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:42:50Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50273,
+          "title": "[material-ui][Divider] Render a zero count inside the separator",
+          "url": "https://github.com/mui/material-ui/pull/50273",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:41:12Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50272,
+          "title": "[material-ui][CardHeader] Keep zero counts in the avatar and action slots",
+          "url": "https://github.com/mui/material-ui/pull/50272",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:39:35Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50271,
+          "title": "[utils] Exercise timeout replacement and cleanup on unmount",
+          "url": "https://github.com/mui/material-ui/pull/50271",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:38:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50270,
+          "title": "[utils] Cover undefined results and remounts in useLazyRef",
+          "url": "https://github.com/mui/material-ui/pull/50270",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:36:42Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50269,
+          "title": "[utils] Verify retained event callbacks use the latest committed handler",
+          "url": "https://github.com/mui/material-ui/pull/50269",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:35:14Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 50268,
+          "title": "[utils] Read node refs when props shadow propertyIsEnumerable",
+          "url": "https://github.com/mui/material-ui/pull/50268",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:32:19Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Ant Design",
+      "repo": "ant-design/ant-design",
+      "focus": "Forms, images & dialog lifecycles",
+      "accent": "#7ECBB9",
+      "asset": "ant-design",
+      "merged": 0,
+      "open": 30,
+      "drafts": 0,
+      "totalAuthored": 30,
+      "sourceQuery": "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 60409,
+          "title": "test: cover Table column defaults with nested groups and special columns",
+          "url": "https://github.com/ant-design/ant-design/pull/60409",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:08:52Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60408,
+          "title": "test: cover Statistic timer unit carry and escaped format tokens",
+          "url": "https://github.com/ant-design/ant-design/pull/60408",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:07:55Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60407,
+          "title": "test: cover QRCode refresh actions across status changes",
+          "url": "https://github.com/ant-design/ant-design/pull/60407",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:06:58Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60406,
+          "title": "test: cover independent responsive Grid gutters across viewport changes",
+          "url": "https://github.com/ant-design/ant-design/pull/60406",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:06:02Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60405,
+          "title": "test: cover Form validation errors arriving during the clear delay",
+          "url": "https://github.com/ant-design/ant-design/pull/60405",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:05:05Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60404,
+          "title": "test: exercise Descriptions filled spans across responsive column changes",
+          "url": "https://github.com/ant-design/ant-design/pull/60404",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:04:08Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60403,
+          "title": "fix: stop the Spin auto-progress interval once progress plateaus",
+          "url": "https://github.com/ant-design/ant-design/pull/60403",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:03:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60402,
+          "title": "fix: release the Popconfirm PurePanel click guard after synchronous callbacks",
+          "url": "https://github.com/ant-design/ant-design/pull/60402",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:02:14Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60401,
+          "title": "fix: preserve Notification stack defaults for undefined options",
+          "url": "https://github.com/ant-design/ant-design/pull/60401",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:01:17Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60400,
+          "title": "fix: drop detached item keys from the Masonry ref map",
+          "url": "https://github.com/ant-design/ant-design/pull/60400",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T11:00:21Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60399,
+          "title": "fix: measure the latest Masonry items in a pending animation frame",
+          "url": "https://github.com/ant-design/ant-design/pull/60399",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:59:24Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60398,
+          "title": "fix: render Image placeholder arrays without a source URL",
+          "url": "https://github.com/ant-design/ant-design/pull/60398",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:58:27Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60397,
+          "title": "fix: isolate Form updates queued in different animation frames",
+          "url": "https://github.com/ant-design/ant-design/pull/60397",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:57:31Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60396,
+          "title": "test: cover close button accessibility props across context overrides",
+          "url": "https://github.com/ant-design/ant-design/pull/60396",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:53:51Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60395,
+          "title": "fix: suspend Transfer filtering when search is hidden",
+          "url": "https://github.com/ant-design/ant-design/pull/60395",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:52:48Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60394,
+          "title": "fix: restore parent theme identity when an empty ConfigProvider theme is removed",
+          "url": "https://github.com/ant-design/ant-design/pull/60394",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:51:45Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60393,
+          "title": "fix: skip non-array child fields when building the Table row lookup",
+          "url": "https://github.com/ant-design/ant-design/pull/60393",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:50:43Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60392,
+          "title": "fix: preserve arrays of nodes as Typography ellipsis tooltip content",
+          "url": "https://github.com/ant-design/ant-design/pull/60392",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:50:26Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60391,
+          "title": "fix: keep Timeline title layout for a zero-based milestone",
+          "url": "https://github.com/ant-design/ant-design/pull/60391",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:49:21Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60390,
+          "title": "fix: avoid activating a Steps ellipsis before the initial step",
+          "url": "https://github.com/ant-design/ant-design/pull/60390",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:48:18Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60389,
+          "title": "fix: respect numeric zero as a Popconfirm action label",
+          "url": "https://github.com/ant-design/ant-design/pull/60389",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:47:15Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60388,
+          "title": "fix: bound pending Input value-attribute cleanup timers",
+          "url": "https://github.com/ant-design/ant-design/pull/60388",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:46:10Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60387,
+          "title": "test: cover Transfer ordering when missing records arrive after the target keys",
+          "url": "https://github.com/ant-design/ant-design/pull/60387",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:44:43Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60386,
+          "title": "test: exercise clipboard fallback after a rejected write and listener cleanup",
+          "url": "https://github.com/ant-design/ant-design/pull/60386",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:43:15Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60385,
+          "title": "fix: use the data URL media type for Upload image detection",
+          "url": "https://github.com/ant-design/ant-design/pull/60385",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:41:47Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60384,
+          "title": "fix: preserve explicit falsy properties on proxied refs",
+          "url": "https://github.com/ant-design/ant-design/pull/60384",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:40:17Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60383,
+          "title": "fix: honor explicit align=\"stretch\" on Flex",
+          "url": "https://github.com/ant-design/ant-design/pull/60383",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:38:48Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60382,
+          "title": "test: keep a second Modal.useModal confirmation usable after the first closes",
+          "url": "https://github.com/ant-design/ant-design/pull/60382",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:36:47Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60381,
+          "title": "test: guard against mutating a shared mask object",
+          "url": "https://github.com/ant-design/ant-design/pull/60381",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:35:14Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 60380,
+          "title": "refactor: narrow the internal range selection key callback to the item",
+          "url": "https://github.com/ant-design/ant-design/pull/60380",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:32:50Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Doocs LeetCode",
+      "repo": "doocs/leetcode",
+      "focus": "Swift solutions & edge cases",
+      "accent": "#F4C965",
+      "asset": "doocs-leetcode",
+      "merged": 0,
+      "open": 30,
+      "drafts": 0,
+      "totalAuthored": 30,
+      "sourceQuery": "https://github.com/doocs/leetcode/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 6443,
+          "title": "feat: add Swift solution for 0067.Add Binary",
+          "url": "https://github.com/doocs/leetcode/pull/6443",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:47:14Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6442,
+          "title": "feat: add Swift solution for 0064.Minimum Path Sum",
+          "url": "https://github.com/doocs/leetcode/pull/6442",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:46:16Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6441,
+          "title": "feat: add Swift solution for 0056.Merge Intervals",
+          "url": "https://github.com/doocs/leetcode/pull/6441",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:45:18Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6440,
+          "title": "feat: add Swift solution for 0055.Jump Game",
+          "url": "https://github.com/doocs/leetcode/pull/6440",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:44:20Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6439,
+          "title": "feat: add Swift solution for 0053.Maximum Subarray",
+          "url": "https://github.com/doocs/leetcode/pull/6439",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:43:21Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6438,
+          "title": "feat: add Swift solution for 0050.Pow(x, n)",
+          "url": "https://github.com/doocs/leetcode/pull/6438",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:42:22Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6437,
+          "title": "feat: add Swift solution for 0049.Group Anagrams",
+          "url": "https://github.com/doocs/leetcode/pull/6437",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:41:24Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6436,
+          "title": "feat: add Swift solution for 0048.Rotate Image",
+          "url": "https://github.com/doocs/leetcode/pull/6436",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:40:25Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6435,
+          "title": "feat: add Swift solution for 0046.Permutations",
+          "url": "https://github.com/doocs/leetcode/pull/6435",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:39:26Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6434,
+          "title": "feat: add Swift solution for 0045.Jump Game II",
+          "url": "https://github.com/doocs/leetcode/pull/6434",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:38:28Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6433,
+          "title": "feat: add Swift solution for 0042.Trapping Rain Water",
+          "url": "https://github.com/doocs/leetcode/pull/6433",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:37:28Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6432,
+          "title": "feat: add Swift solution for 0041.First Missing Positive",
+          "url": "https://github.com/doocs/leetcode/pull/6432",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:36:30Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6431,
+          "title": "feat: add Swift solution for 0039.Combination Sum",
+          "url": "https://github.com/doocs/leetcode/pull/6431",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:35:30Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6430,
+          "title": "feat: add Swift solution for 0036.Valid Sudoku",
+          "url": "https://github.com/doocs/leetcode/pull/6430",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:34:31Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6429,
+          "title": "feat: add Swift solution for 0034.Find First and Last Position of Element in Sorted Array",
+          "url": "https://github.com/doocs/leetcode/pull/6429",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:33:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6428,
+          "title": "feat: add Swift solution for 0033.Search in Rotated Sorted Array",
+          "url": "https://github.com/doocs/leetcode/pull/6428",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:32:34Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6427,
+          "title": "feat: add Swift solution for 0032.Longest Valid Parentheses",
+          "url": "https://github.com/doocs/leetcode/pull/6427",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:31:35Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6426,
+          "title": "feat: add Swift solution for 0031.Next Permutation",
+          "url": "https://github.com/doocs/leetcode/pull/6426",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:30:37Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6425,
+          "title": "feat: add Swift solution for 0022.Generate Parentheses",
+          "url": "https://github.com/doocs/leetcode/pull/6425",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:29:38Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6424,
+          "title": "feat: add Swift solution for 0020.Valid Parentheses",
+          "url": "https://github.com/doocs/leetcode/pull/6424",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:28:40Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6423,
+          "title": "feat: add Swift solution for 0017.Letter Combinations of a Phone Number",
+          "url": "https://github.com/doocs/leetcode/pull/6423",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:28:22Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6422,
+          "title": "feat: add Swift solution for 0016.3Sum Closest",
+          "url": "https://github.com/doocs/leetcode/pull/6422",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:26:58Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6421,
+          "title": "feat: add Swift solution for 0015.3Sum",
+          "url": "https://github.com/doocs/leetcode/pull/6421",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:25:34Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6420,
+          "title": "feat: add Swift solution for 0013.Roman to Integer",
+          "url": "https://github.com/doocs/leetcode/pull/6420",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:24:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6419,
+          "title": "feat: add Swift solution for 0012.Integer to Roman",
+          "url": "https://github.com/doocs/leetcode/pull/6419",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:22:47Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6418,
+          "title": "feat: add Swift solution for 0011.Container With Most Water",
+          "url": "https://github.com/doocs/leetcode/pull/6418",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:21:23Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6417,
+          "title": "feat: add Swift solution for 0009.Palindrome Number",
+          "url": "https://github.com/doocs/leetcode/pull/6417",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:19:59Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6416,
+          "title": "feat: add Swift solution for 0007.Reverse Integer",
+          "url": "https://github.com/doocs/leetcode/pull/6416",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:18:35Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6415,
+          "title": "feat: add Swift solution for 0006.Zigzag Conversion",
+          "url": "https://github.com/doocs/leetcode/pull/6415",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:17:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 6414,
+          "title": "feat: add Swift solution for 0005.Longest Palindromic Substring",
+          "url": "https://github.com/doocs/leetcode/pull/6414",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:16:45Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Xmake Repo",
+      "repo": "xmake-io/xmake-repo",
+      "focus": "C++ packages & compile tests",
+      "accent": "#9AB7F0",
+      "asset": "xmake-repo",
+      "merged": 0,
+      "open": 30,
+      "drafts": 0,
+      "totalAuthored": 30,
+      "sourceQuery": "https://github.com/xmake-io/xmake-repo/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 11624,
+          "title": "New package: zug v0.1.2",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11624",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:52:07Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11623,
+          "title": "New package: veque v1.4.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11623",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:51:00Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11622,
+          "title": "New package: tsl-array-hash v0.7.2",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11622",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:49:53Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11621,
+          "title": "New package: mpark-patterns v0.3.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11621",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:48:47Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11620,
+          "title": "New package: meojson v5.1.2",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11620",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:47:41Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11619,
+          "title": "New package: logfault v0.8.5",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11619",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:46:34Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11618,
+          "title": "New package: libcuckoo v0.3.1",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11618",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:45:27Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11617,
+          "title": "New package: jthread-lite v0.1.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11617",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:44:18Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11616,
+          "title": "New package: jtckdint v1.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11616",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:43:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11615,
+          "title": "New package: icecream-cpp v1.1.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11615",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:42:05Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11614,
+          "title": "New package: fire-hpp v1.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11614",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:40:58Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11613,
+          "title": "New package: dtl v1.21",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11613",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:39:52Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11612,
+          "title": "New package: aixlog v1.5.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11612",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:38:45Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11611,
+          "title": "New package: tinytoml v0.4",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11611",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:38:28Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11610,
+          "title": "New package: st-tree v1.4.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11610",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:37:30Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11609,
+          "title": "New package: si v2.5.3",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11609",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:36:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11608,
+          "title": "New package: nlohmann-fifo-map v1.0.1",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11608",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:35:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11607,
+          "title": "New package: lest v1.37.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11607",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:34:32Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11606,
+          "title": "New package: jfalcou-spy v4.0.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11606",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:33:34Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11605,
+          "title": "New package: imageinfo v2.0.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11605",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:32:34Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11604,
+          "title": "New package: hfsm2 v2.12.1",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11604",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:31:35Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11603,
+          "title": "New package: fixed-string v0.1.1",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11603",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:30:37Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11602,
+          "title": "New package: ctml v2.0.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11602",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:29:38Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11601,
+          "title": "New package: argagg v0.4.7",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11601",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:28:40Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11600,
+          "title": "New package: tinyfsm v0.3.3",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11600",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:28:18Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11599,
+          "title": "New package: safeint v3.0.30",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11599",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:27:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11598,
+          "title": "New package: fkyaml v0.5.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11598",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:26:03Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11597,
+          "title": "New package: clipp v1.5.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11597",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:24:56Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11596,
+          "title": "New package: any-lite v0.5.0",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11596",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:23:50Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11595,
+          "title": "New package: spscqueue v2.0.1",
+          "url": "https://github.com/xmake-io/xmake-repo/pull/11595",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:22:59Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "The Algorithms · Python",
+      "repo": "TheAlgorithms/Python",
+      "focus": "Graph flows & dynamic programming",
+      "accent": "#7ECBB9",
+      "asset": "thealgorithms-python",
+      "merged": 0,
+      "open": 3,
+      "drafts": 0,
+      "totalAuthored": 4,
+      "sourceQuery": "https://github.com/TheAlgorithms/Python/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 16033,
+          "title": "fix(palindrome_partitioning): return zero cuts for the empty string",
+          "url": "https://github.com/TheAlgorithms/Python/pull/16033",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:24:03Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 16032,
+          "title": "fix(dinic): reject identical source and sink before augmenting",
+          "url": "https://github.com/TheAlgorithms/Python/pull/16032",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:22:58Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 16031,
+          "title": "fix(bitmask): invalidate assignment state when eligibility changes",
+          "url": "https://github.com/TheAlgorithms/Python/pull/16031",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:21:53Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 16030,
+          "title": "fix(matrix_chain_order): preserve costs above sys.maxsize and their split indices",
+          "url": "https://github.com/TheAlgorithms/Python/pull/16030",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T10:21:07Z",
           "state": "open",
           "isDraft": false,
           "mergedAt": null
@@ -3047,11 +4357,11 @@
     }
   ],
   "yearTotals": {
-    "totalAuthored": 298,
-    "merged": 100,
-    "open": 110,
-    "drafts": 21,
-    "closedUnmerged": 88
+    "totalAuthored": 422,
+    "merged": 111,
+    "open": 222,
+    "drafts": 0,
+    "closedUnmerged": 89
   },
   "closedOnlyRepositories": [
     {

@@ -53,47 +53,69 @@ I also build [Typebar](https://github.com/nateEc/MacNative-mType) for multilingu
 
 ## Open-source contributions
 
-<picture><source media="(max-width: 600px)" srcset="profile/open-source-mobile.svg?v=20261227" /><img src="profile/open-source.svg?v=20261227" width="100%" alt="100 merged pull requests and 110 open pull requests across 10 public projects in 2026. Open includes 21 drafts." /></picture>
+<picture><source media="(max-width: 600px)" srcset="profile/open-source-mobile.svg?v=20261227-422" /><img src="profile/open-source.svg?v=20261227-422" width="100%" alt="111 merged pull requests and 222 open pull requests across 15 public projects in 2026." /></picture>
 
-<sub>Public PRs I opened in 2026 · Verified 2026-12-27 · Filled dots show merged PRs. Outlines show open PRs, including 21 drafts. <a href="https://github.com/nateEc/nateEc/blob/main/profile/contributions.json">View the records ↗</a></sub>
+<sub>Public PRs I opened in 2026 · Verified 2026-12-27 · Filled dots show merged PRs. Outlines show open PRs. <a href="https://github.com/nateEc/nateEc/blob/main/profile/contributions.json">View the records ↗</a></sub>
 
-<a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/t3code-mobile.svg?v=20261227" /><img src="profile/t3code.svg?v=20261227" width="49%" alt="T3 Code — 22 merged, 27 open. Updates, Git &amp; keyboard shortcuts." /></picture></a>
-<a href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/opentv-mobile.svg?v=20261227" /><img src="profile/opentv.svg?v=20261227" width="49%" alt="OpenTV — 21 merged, 17 open. Imports, canvas saves &amp; exports." /></picture></a>
+<a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/t3code-mobile.svg?v=20261227-422" /><img src="profile/t3code.svg?v=20261227-422" width="49%" alt="T3 Code — 23 merged, 26 open. Updates, Git &amp; keyboard shortcuts." /></picture></a>
+<a href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/opentv-mobile.svg?v=20261227-422" /><img src="profile/opentv.svg?v=20261227-422" width="49%" alt="OpenTV — 21 merged, 17 open. Imports, canvas saves &amp; exports." /></picture></a>
 
-<a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/orca-mobile.svg?v=20261227" /><img src="profile/orca.svg?v=20261227" width="49%" alt="Orca — 2 merged, 28 open. SSH hosts &amp; model names." /></picture></a>
-<a href="https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/teamai-cli-mobile.svg?v=20261227" /><img src="profile/teamai-cli.svg?v=20261227" width="49%" alt="TeamAI CLI — 44 merged, 0 open. Hooks, diagnostics &amp; PR reviews." /></picture></a>
+<a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/orca-mobile.svg?v=20261227-422" /><img src="profile/orca.svg?v=20261227-422" width="49%" alt="Orca — 2 merged, 28 open. SSH hosts &amp; model names." /></picture></a>
+<a href="https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/teamai-cli-mobile.svg?v=20261227-422" /><img src="profile/teamai-cli.svg?v=20261227-422" width="49%" alt="TeamAI CLI — 44 merged, 0 open. Hooks, diagnostics &amp; PR reviews." /></picture></a>
 
 **Selected merges**
 
-- **T3 Code** can [check for updates again](https://github.com/pingdotgg/t3code/pull/66590) after a malformed download event.
+- **T3 Code** [keeps user instructions ahead of automated prompts](https://github.com/pingdotgg/t3code/pull/66628) during handoffs and [recovers from malformed update events](https://github.com/pingdotgg/t3code/pull/66590).
 - **OpenTV** [keeps imported files](https://github.com/nexu-io/opentv/pull/975) when the canvas saves but the project metadata write fails.
 - **Orca** now shows [full SSH host labels](https://github.com/stablyai/orca/pull/85840) in settings and [recognizable model aliases](https://github.com/stablyai/orca/pull/85738) in the Claude CLI integration.
 - **TeamAI CLI** [fetches the complete base history](https://github.com/Tencent/teamai-cli/pull/1449) so reviews compare the right changes.
 
-### In progress
+### Desktop apps and agent tools
 
-<a href="https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/cherry-studio-mobile.svg?v=20261227" /><img src="profile/cherry-studio.svg?v=20261227" width="49%" alt="Cherry Studio — 0 merged, 21 open, including 21 drafts. Agent sessions &amp; knowledge bases." /></picture></a>
-<a href="https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/hyperframes-mobile.svg?v=20261227" /><img src="profile/hyperframes.svg?v=20261227" width="49%" alt="HyperFrames — 0 merged, 5 open. Media relinking &amp; timeline edits." /></picture></a>
+<a href="https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/cherry-studio-mobile.svg?v=20261227-422" /><img src="profile/cherry-studio.svg?v=20261227-422" width="49%" alt="Cherry Studio — 10 merged, 11 open. Agent sessions &amp; knowledge bases." /></picture></a>
+<a href="https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/hyperframes-mobile.svg?v=20261227-422" /><img src="profile/hyperframes.svg?v=20261227-422" width="49%" alt="HyperFrames — 0 merged, 5 open. Media relinking &amp; timeline edits." /></picture></a>
 
-- **Cherry Studio** · My drafts cover [recovering the knowledge base list](https://github.com/CherryHQ/cherry-studio/pull/30491), [deleting withdrawn messages](https://github.com/CherryHQ/cherry-studio/pull/30495), and [previewing which conversations a project deletion will remove](https://github.com/CherryHQ/cherry-studio/pull/30498).
+- **Cherry Studio** merged 10 of my contributions, including [keeping valid knowledge bases visible](https://github.com/CherryHQ/cherry-studio/pull/30491), [preserving the selected provider when reopening a draft](https://github.com/CherryHQ/cherry-studio/pull/30477) and [previewing affected sessions before project deletion](https://github.com/CherryHQ/cherry-studio/pull/30498).
 - **HyperFrames** · I’ve proposed fixes for [finding missing media](https://github.com/heygen-com/hyperframes/pull/11070) and [keeping expressions in scope when splitting a timeline](https://github.com/heygen-com/hyperframes/pull/11068).
 - **AG-UI** · I’ve asked about [optional A2UI v1.0 support in TypeScript](https://github.com/ag-ui-protocol/ag-ui/issues/3664#issuecomment-8110835116) and [event compaction in Python](https://github.com/ag-ui-protocol/ag-ui/issues/665#issuecomment-8110882041). These are issue discussions.
+
+### Component libraries
+
+<a href="https://github.com/mui/material-ui/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/material-ui-mobile.svg?v=20261227-422" /><img src="profile/material-ui.svg?v=20261227-422" width="49%" alt="Material UI — 0 merged, 30 open. Keyboard focus &amp; touch gestures." /></picture></a>
+<a href="https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/ant-design-mobile.svg?v=20261227-422" /><img src="profile/ant-design.svg?v=20261227-422" width="49%" alt="Ant Design — 0 merged, 30 open. Forms, images &amp; dialog lifecycles." /></picture></a>
+
+- **Material UI** · I tested how [menu search handles text composition and spaces](https://github.com/mui/material-ui/pull/50287) and how [a drawer recovers from a canceled swipe](https://github.com/mui/material-ui/pull/50294).
+- **Ant Design** · I proposed [keeping form updates in their original animation frames](https://github.com/ant-design/ant-design/pull/60397) and added a test for [closing one confirmation while another stays open](https://github.com/ant-design/ant-design/pull/60382).
+
+### Algorithms and C++ packages
+
+<a href="https://github.com/doocs/leetcode/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/doocs-leetcode-mobile.svg?v=20261227-422" /><img src="profile/doocs-leetcode.svg?v=20261227-422" width="49%" alt="Doocs LeetCode — 0 merged, 30 open. Swift solutions &amp; edge cases." /></picture></a>
+<a href="https://github.com/xmake-io/xmake-repo/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/xmake-repo-mobile.svg?v=20261227-422" /><img src="profile/xmake-repo.svg?v=20261227-422" width="49%" alt="Xmake Repo — 0 merged, 30 open. C++ packages &amp; compile tests." /></picture></a>
+
+- **Doocs LeetCode** · I compiled Swift solutions and checked them against the Python implementations, including [longest palindromic substring](https://github.com/doocs/leetcode/pull/6414) and [trapping rain water](https://github.com/doocs/leetcode/pull/6433).
+- **Xmake Repo** · I packaged header-only C++ libraries such as [SPSCQueue](https://github.com/xmake-io/xmake-repo/pull/11595) and [Zug](https://github.com/xmake-io/xmake-repo/pull/11624) and compiled a small program against each installation.
+
+<p align="center">
+<a href="https://github.com/TheAlgorithms/Python/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/thealgorithms-python-mobile.svg?v=20261227-422" /><img src="profile/thealgorithms-python.svg?v=20261227-422" width="49%" alt="The Algorithms · Python — 0 merged, 3 open. Graph flows &amp; dynamic programming." /></picture></a>
+</p>
+
+- **The Algorithms · Python** · My fixes address [large matrix-chain costs](https://github.com/TheAlgorithms/Python/pull/16030), [stale state between assignment runs](https://github.com/TheAlgorithms/Python/pull/16031) and [a flow computation that never stops when source and sink coincide](https://github.com/TheAlgorithms/Python/pull/16032).
 
 <details>
 <summary>Four more projects and how I count contributions</summary>
 
-<a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/hermes-agent-mobile.svg?v=20261227" /><img src="profile/hermes-agent.svg?v=20261227" width="49%" alt="Hermes Agent — 1 merged, 8 open. Remote workspaces &amp; tools." /></picture></a>
-<a href="https://github.com/xvirobotics/metabot/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/metabot-mobile.svg?v=20261227" /><img src="profile/metabot.svg?v=20261227" width="49%" alt="MetaBot — 9 merged, 0 open. Session recovery &amp; setup." /></picture></a>
+<a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/hermes-agent-mobile.svg?v=20261227-422" /><img src="profile/hermes-agent.svg?v=20261227-422" width="49%" alt="Hermes Agent — 1 merged, 8 open. Remote workspaces &amp; tools." /></picture></a>
+<a href="https://github.com/xvirobotics/metabot/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/metabot-mobile.svg?v=20261227-422" /><img src="profile/metabot.svg?v=20261227-422" width="49%" alt="MetaBot — 9 merged, 0 open. Session recovery &amp; setup." /></picture></a>
 
-<a href="https://github.com/abus-aikorea/voice-pro/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/voice-pro-mobile.svg?v=20261227" /><img src="profile/voice-pro.svg?v=20261227" width="49%" alt="Voice Pro — 0 merged, 4 open. CPU setup &amp; translation support." /></picture></a>
-<a href="https://github.com/0xsline/awesome-deepseek-harness/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/deepseek-harness-mobile.svg?v=20261227" /><img src="profile/deepseek-harness.svg?v=20261227" width="49%" alt="Awesome DeepSeek Harness — 1 merged, 0 open. DSH Git Workbench listing." /></picture></a>
+<a href="https://github.com/abus-aikorea/voice-pro/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/voice-pro-mobile.svg?v=20261227-422" /><img src="profile/voice-pro.svg?v=20261227-422" width="49%" alt="Voice Pro — 0 merged, 4 open. CPU setup &amp; translation support." /></picture></a>
+<a href="https://github.com/0xsline/awesome-deepseek-harness/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"><picture><source media="(max-width: 600px)" srcset="profile/deepseek-harness-mobile.svg?v=20261227-422" /><img src="profile/deepseek-harness.svg?v=20261227-422" width="49%" alt="Awesome DeepSeek Harness — 1 merged, 0 open. DSH Git Workbench listing." /></picture></a>
 
 - **Hermes Agent** merged [remote file browsing for SSH workspaces](https://github.com/NousResearch/hermes-agent/pull/99538).
 - **MetaBot** merged changes to [verify Windows bridge startup](https://github.com/xvirobotics/metabot/pull/360) and [prevent duplicate actions on retries](https://github.com/xvirobotics/metabot/pull/357).
 - **Voice Pro** has open proposals for [a CPU-only Docker setup](https://github.com/abus-aikorea/voice-pro/pull/107) and [Azure Translator compatibility](https://github.com/abus-aikorea/voice-pro/pull/102).
 - **Awesome DeepSeek Harness** merged [a listing for my Git workbench](https://github.com/0xsline/awesome-deepseek-harness/pull/562).
 
-The cards cover public projects with a merged or open pull request I submitted in 2026. Of 110 open PRs, 89 are ready for review and 21 are drafts. The 88 PRs closed without a merge are excluded from both totals. Each card links to GitHub’s live list for that project.
+I opened 422 public PRs outside my own repositories in 2026. All 222 open PRs are ready for review. The 89 PRs closed without a merge are excluded from both headline counts. Issue discussions and branches on my forks are excluded. Each card links to the live list on GitHub.
 
 </details>
 
