@@ -1,431 +1,440 @@
 {
-  "schemaVersion": 2,
-  "verifiedAt": "2026-10-25",
+  "schemaVersion": 3,
+  "verifiedAt": "2026-12-27",
+  "year": 2026,
   "author": "nateEc",
-  "scope": "Authored pull requests in these four public upstream repositories only. Merged and open are separate snapshot counts; closed unmerged PRs, fork-only branches and private work are excluded from the visual totals.",
+  "scope": "Public pull requests opened in 2026 outside my own repositories. Project cards cover repositories with at least one open or merged PR. Drafts are a subset of open PRs. Closed unmerged submissions, issue comments and fork branches do not count toward either number.",
   "repositories": [
-    {
-      "name": "TeamAI CLI",
-      "repo": "Tencent/teamai-cli",
-      "focus": "Hooks, config & delivery",
-      "accent": "#7ECBB9",
-      "asset": "teamai-cli",
-      "merged": 32,
-      "open": 13,
-      "totalAuthored": 49,
-      "sourceQuery": "https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr+author%3AnateEc",
-      "pullRequests": [
-        {
-          "number": 1374,
-          "title": "fix(recall): judge native Stop replies from session recall evidence",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1374",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1373,
-          "title": "fix(models): follow the recorded CodeBuddy configuration home",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1373",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-25T09:21:31Z"
-        },
-        {
-          "number": 1372,
-          "title": "fix(omp): launch extension callbacks through the installed CLI",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1372",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-25T09:21:42Z"
-        },
-        {
-          "number": 1371,
-          "title": "fix(codebuddy): follow the recorded home for hooks",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1371",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1370,
-          "title": "fix(muse): follow the recorded home for hook settings",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1370",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1369,
-          "title": "fix(opencode): follow the recorded configuration home for plugins",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1369",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1368,
-          "title": "fix(pi): follow the recorded home for hook extensions",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1368",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1367,
-          "title": "fix(hermes): launch plugin and status hook through the installed CLI",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1367",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1366,
-          "title": "fix(models): follow the recorded Muse configuration home",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1366",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-25T09:21:20Z"
-        },
-        {
-          "number": 1365,
-          "title": "fix(pi): launch hooks through the installed Node entry",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1365",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-25T09:18:34Z"
-        },
-        {
-          "number": 1349,
-          "title": "test(isolation): reject temporary directories inside Git checkouts",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1349",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T16:16:26Z"
-        },
-        {
-          "number": 1347,
-          "title": "fix(session): match CodeBuddy long project directory names",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1347",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T16:16:14Z"
-        },
-        {
-          "number": 1346,
-          "title": "fix(mcp): keep Muse ownership across JSON key reordering",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1346",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1345,
-          "title": "fix(mcp): preserve Muse-saved entries during reconciliation",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1345",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T16:16:01Z"
-        },
-        {
-          "number": 1344,
-          "title": "fix(init): anchor workspace onboarding to repository roots",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1344",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T18:40:16Z"
-        },
-        {
-          "number": 1343,
-          "title": "fix(doctor): detect oversized ZCode hook rule replies",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1343",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T18:33:20Z"
-        },
-        {
-          "number": 1342,
-          "title": "fix(ai): preserve stdout errors and exit diagnostics",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1342",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T14:10:15Z"
-        },
-        {
-          "number": 1341,
-          "title": "fix(kiro): use standalone V3 session-start hooks",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1341",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1340,
-          "title": "fix(pi): deliver user context to active override files",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1340",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1339,
-          "title": "fix(push): preserve placed-agent history during format conversion",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1339",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1337,
-          "title": "fix(hooks): recover dispatch from a removed working directory",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1337",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1336,
-          "title": "fix(hooks): launch OpenCode through the installed Node entry",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1336",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T17:56:47Z"
-        },
-        {
-          "number": 1335,
-          "title": "fix(doctor): report blocked skill directories and preserve them on uninstall",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1335",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1334,
-          "title": "fix(session): serialize archive publication and roll back failed saves",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1334",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T12:50:54Z"
-        },
-        {
-          "number": 1333,
-          "title": "fix(push): guard stale self-mode skill directories",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1333",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T18:33:28Z"
-        },
-        {
-          "number": 1332,
-          "title": "fix(doctor): report OpenClaw bootstrap file truncation",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1332",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T12:50:46Z"
-        },
-        {
-          "number": 1331,
-          "title": "fix(doctor): check the complete Hermes SOUL read budget",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1331",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T18:33:36Z"
-        },
-        {
-          "number": 1330,
-          "title": "fix(hooks): use the HOME ZCode config in self scope",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1330",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T12:50:38Z"
-        },
-        {
-          "number": 1329,
-          "title": "feat(push): support explicitly shared-root resources",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1329",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T18:26:13Z"
-        },
-        {
-          "number": 1328,
-          "title": "fix(init): preserve worktrees when replacing a team clone",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1328",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": null
-        },
-        {
-          "number": 1319,
-          "title": "fix(mcp): retain Muse ownership after inferred stdio saves",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1319",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T11:33:46Z"
-        },
-        {
-          "number": 1318,
-          "title": "fix(git-exclude): classify internal Claude instruction files",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1318",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T11:33:22Z"
-        },
-        {
-          "number": 1317,
-          "title": "fix(hooks): run POSIX DSH hooks without login profiles",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1317",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T18:19:01Z"
-        },
-        {
-          "number": 1316,
-          "title": "fix(hooks): keep ZCode replies free of login shell output",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1316",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T18:18:54Z"
-        },
-        {
-          "number": 1315,
-          "title": "fix(session): preserve Buddy drive letters in project directories",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1315",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T11:33:10Z"
-        },
-        {
-          "number": 1311,
-          "title": "fix(hermes): quote managed hook script paths",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1311",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T11:33:34Z"
-        },
-        {
-          "number": 1310,
-          "title": "fix(skills): isolate files blocking tool skill directories",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1310",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T10:18:49Z"
-        },
-        {
-          "number": 1309,
-          "title": "fix(cli): explain unavailable working directories before migration",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1309",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T10:18:01Z"
-        },
-        {
-          "number": 1308,
-          "title": "fix(ai): invoke OpenClaw through its agent command",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1308",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T10:17:50Z"
-        },
-        {
-          "number": 1307,
-          "title": "fix(openclaw): launch hooks through the installed Node entry",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1307",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T10:18:13Z"
-        },
-        {
-          "number": 1306,
-          "title": "feat(workflow): add durable pull request delivery",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1306",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T21:43:14Z"
-        },
-        {
-          "number": 1304,
-          "title": "feat(workflow): add session discovery and managed public leases",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1304",
-          "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
-        },
-        {
-          "number": 1303,
-          "title": "feat(workflow): enforce scoped requirements and execution limits",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1303",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T19:44:13Z"
-        },
-        {
-          "number": 1302,
-          "title": "refactor(session): centralize migration results and archive ownership",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1302",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-23T10:19:03Z"
-        },
-        {
-          "number": 1301,
-          "title": "perf(search): reuse unchanged index source entries",
-          "url": "https://github.com/Tencent/teamai-cli/pull/1301",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-10-24T19:33:32Z"
-        },
-        {
-          "number": 469,
-          "title": "refactor(providers): 统一 Git 与 HTTP 资源后端",
-          "url": "https://github.com/Tencent/teamai-cli/pull/469",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": null
-        },
-        {
-          "number": 468,
-          "title": "feat(metrics): 增加可信的会话与成本趋势",
-          "url": "https://github.com/Tencent/teamai-cli/pull/468",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": "2026-09-10T02:36:44Z"
-        },
-        {
-          "number": 467,
-          "title": "fix(recall): 同步清理已删除的团队经验",
-          "url": "https://github.com/Tencent/teamai-cli/pull/467",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": null
-        },
-        {
-          "number": 466,
-          "title": "fix: 修复经验镜像与会话趋势并统一资源后端",
-          "url": "https://github.com/Tencent/teamai-cli/pull/466",
-          "author": "nateEc",
-          "state": "closed",
-          "mergedAt": null
-        }
-      ]
-    },
     {
       "name": "T3 Code",
       "repo": "pingdotgg/t3code",
-      "focus": "Sessions, contracts & workbench",
+      "focus": "Updates, Git & keyboard shortcuts",
       "accent": "#9AB7F0",
       "asset": "t3code",
-      "merged": 14,
+      "merged": 22,
       "open": 27,
-      "totalAuthored": 55,
-      "sourceQuery": "https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc",
+      "drafts": 0,
+      "totalAuthored": 96,
+      "sourceQuery": "https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
       "pullRequests": [
+        {
+          "number": 66762,
+          "title": "fix(desktop): skip .deb updates when dpkg does not own the running app",
+          "url": "https://github.com/pingdotgg/t3code/pull/66762",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T23:06:05Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66760,
+          "title": "fix(server): keep Codex's local MCP requests out of the system proxy",
+          "url": "https://github.com/pingdotgg/t3code/pull/66760",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T23:03:20Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66755,
+          "title": "fix(release): stop stable and nightly builds when signing credentials are missing",
+          "url": "https://github.com/pingdotgg/t3code/pull/66755",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:48:39Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66750,
+          "title": "fix(server): remove abandoned Git index refresh locks",
+          "url": "https://github.com/pingdotgg/t3code/pull/66750",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:41:50Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66745,
+          "title": "fix(server): group repeated edits to a watched PR comment",
+          "url": "https://github.com/pingdotgg/t3code/pull/66745",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:26:25Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66735,
+          "title": "fix(server): tell the parent agent when a delegated child needs approval",
+          "url": "https://github.com/pingdotgg/t3code/pull/66735",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:00:05Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66732,
+          "title": "fix(server): avoid downloading the same submodule history for each new worktree",
+          "url": "https://github.com/pingdotgg/t3code/pull/66732",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T21:49:57Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66718,
+          "title": "fix(codex): honor the target instance’s configured effort when the model supports it",
+          "url": "https://github.com/pingdotgg/t3code/pull/66718",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T21:18:59Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66714,
+          "title": "fix(ssh): keep configured forwards out of T3 tunnels on macOS and Linux",
+          "url": "https://github.com/pingdotgg/t3code/pull/66714",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T21:13:48Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66706,
+          "title": "fix(opencode): keep the rest of a prompt when an image cannot be decoded",
+          "url": "https://github.com/pingdotgg/t3code/pull/66706",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T21:02:49Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66698,
+          "title": "fix(server): let an idle service reclaim its home before SSH reconnects",
+          "url": "https://github.com/pingdotgg/t3code/pull/66698",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:52:10Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66692,
+          "title": "fix(server): release idle provider processes sooner after a quota failure",
+          "url": "https://github.com/pingdotgg/t3code/pull/66692",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:41:21Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66681,
+          "title": "fix(claude): keep attached skill names out of command selection",
+          "url": "https://github.com/pingdotgg/t3code/pull/66681",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:17:13Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66675,
+          "title": "fix(acp): ask for approval when a form has no fields",
+          "url": "https://github.com/pingdotgg/t3code/pull/66675",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:09:06Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66667,
+          "title": "fix(desktop): report when the local server never answers sign-in",
+          "url": "https://github.com/pingdotgg/t3code/pull/66667",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:50:17Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66662,
+          "title": "fix(server): a short turn no longer hides when to use a ready background summary",
+          "url": "https://github.com/pingdotgg/t3code/pull/66662",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:33:06Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66658,
+          "title": "fix(tailscale): stop automatic Serve commands from waking a disconnected VPN on macOS",
+          "url": "https://github.com/pingdotgg/t3code/pull/66658",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:27:19Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66648,
+          "title": "fix(wrapped): count DeepSeek prompts on OpenCode Go in the daily model ranking",
+          "url": "https://github.com/pingdotgg/t3code/pull/66648",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:16:55Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66643,
+          "title": "fix(mobile): reopen the iOS preview listener on its original port after suspension",
+          "url": "https://github.com/pingdotgg/t3code/pull/66643",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:03:00Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66640,
+          "title": "fix(server): start the next turn after recovering stopped prompts one at a time",
+          "url": "https://github.com/pingdotgg/t3code/pull/66640",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:56:13Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66639,
+          "title": "fix(server): stop a stalled hosting API from blocking SSH remote discovery",
+          "url": "https://github.com/pingdotgg/t3code/pull/66639",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:52:54Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66628,
+          "title": "fix(server): keep user instructions ahead of automated prompts in handoffs",
+          "url": "https://github.com/pingdotgg/t3code/pull/66628",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:36:18Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66625,
+          "title": "fix(server): keep Codex project assignments and working folders on import",
+          "url": "https://github.com/pingdotgg/t3code/pull/66625",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:30:42Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66620,
+          "title": "fix(antigravity): report the same native error only once",
+          "url": "https://github.com/pingdotgg/t3code/pull/66620",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:23:22Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66617,
+          "title": "fix(server): stop leftover Linux agent scopes when the server shuts down",
+          "url": "https://github.com/pingdotgg/t3code/pull/66617",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:16:40Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66615,
+          "title": "fix(acp): publish the closing answer before a successful turn ends",
+          "url": "https://github.com/pingdotgg/t3code/pull/66615",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:13:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66609,
+          "title": "fix(mobile): cite text across a Windows file link",
+          "url": "https://github.com/pingdotgg/t3code/pull/66609",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:05:59Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66606,
+          "title": "fix(antigravity): keep the previous model list when a refresh returns no models",
+          "url": "https://github.com/pingdotgg/t3code/pull/66606",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:58:54Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66602,
+          "title": "fix(github): report when a review reply stays in a pending review",
+          "url": "https://github.com/pingdotgg/t3code/pull/66602",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:53:48Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66600,
+          "title": "fix(client-runtime): back off when a host keeps failing connection probes",
+          "url": "https://github.com/pingdotgg/t3code/pull/66600",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:51:12Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66596,
+          "title": "fix(acp): mark Devin’s closing reply as final before the turn ends",
+          "url": "https://github.com/pingdotgg/t3code/pull/66596",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:46:30Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66593,
+          "title": "fix(server): keep thread list rows and counts consistent when a run starts",
+          "url": "https://github.com/pingdotgg/t3code/pull/66593",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:42:04Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66591,
+          "title": "fix(server): keep a stopped prompt when its turn finishes during a history check",
+          "url": "https://github.com/pingdotgg/t3code/pull/66591",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:38:19Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66590,
+          "title": "fix(desktop): allow update checks after a malformed download event",
+          "url": "https://github.com/pingdotgg/t3code/pull/66590",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:33:30Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:40:40Z"
+        },
+        {
+          "number": 66589,
+          "title": "fix(server): read numbered pull requests on the newly configured web host",
+          "url": "https://github.com/pingdotgg/t3code/pull/66589",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:32:20Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 66586,
+          "title": "fix(server): handoff picks the only active clone on the linked machine",
+          "url": "https://github.com/pingdotgg/t3code/pull/66586",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:27:06Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 38887,
+          "title": "fix(codex): wait for catalog refresh within the probe budget",
+          "url": "https://github.com/pingdotgg/t3code/pull/38887",
+          "author": "nateEc",
+          "createdAt": "2026-11-19T03:13:56Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 38879,
+          "title": "fix(server): skip item counts during worktree cleanup",
+          "url": "https://github.com/pingdotgg/t3code/pull/38879",
+          "author": "nateEc",
+          "createdAt": "2026-11-19T03:13:29Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 38873,
+          "title": "fix(server): explain how to send after a pending Merge back",
+          "url": "https://github.com/pingdotgg/t3code/pull/38873",
+          "author": "nateEc",
+          "createdAt": "2026-11-19T03:13:06Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-11-19T04:33:14Z"
+        },
+        {
+          "number": 38872,
+          "title": "fix(web): keep added provider instances deletable",
+          "url": "https://github.com/pingdotgg/t3code/pull/38872",
+          "author": "nateEc",
+          "createdAt": "2026-11-19T03:13:03Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 38870,
+          "title": "fix(dev): avoid dependency-triggered server restarts on Windows",
+          "url": "https://github.com/pingdotgg/t3code/pull/38870",
+          "author": "nateEc",
+          "createdAt": "2026-11-19T03:08:17Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-11-19T20:07:11Z"
+        },
         {
           "number": 24740,
           "title": "fix(acp): retain delivered instructions when reopening a conversation",
           "url": "https://github.com/pingdotgg/t3code/pull/24740",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-25T04:55:58Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -433,7 +442,9 @@
           "title": "fix(server): reject Codex turns already owned by an earlier run",
           "url": "https://github.com/pingdotgg/t3code/pull/24736",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-25T04:45:21Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -441,7 +452,9 @@
           "title": "fix(server): preserve agent origin in cross-thread provider messages",
           "url": "https://github.com/pingdotgg/t3code/pull/24725",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-25T04:06:31Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -449,7 +462,9 @@
           "title": "fix(server): optionally watch reviews from a shared account",
           "url": "https://github.com/pingdotgg/t3code/pull/24721",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-25T04:02:27Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -457,7 +472,9 @@
           "title": "feat(server): allow host-managed agent slice memory limits",
           "url": "https://github.com/pingdotgg/t3code/pull/24717",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-25T03:57:25Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -465,7 +482,9 @@
           "title": "fix(claude): close approvals withdrawn by the runtime",
           "url": "https://github.com/pingdotgg/t3code/pull/24715",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-25T03:55:40Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -473,7 +492,9 @@
           "title": "fix(server): thread waits return when a blocking request needs input",
           "url": "https://github.com/pingdotgg/t3code/pull/24712",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-25T03:53:27Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -481,7 +502,9 @@
           "title": "fix(web): size Usage header controls to the available width",
           "url": "https://github.com/pingdotgg/t3code/pull/24123",
           "author": "nateEc",
+          "createdAt": "2026-10-23T13:05:48Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-10-23T17:25:40Z"
         },
         {
@@ -489,7 +512,9 @@
           "title": "fix(usage): show streamed limits for Claude setup-token accounts",
           "url": "https://github.com/pingdotgg/t3code/pull/24119",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T12:48:57Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -497,7 +522,9 @@
           "title": "fix(composer): preserve user-authored text when recalling prompts",
           "url": "https://github.com/pingdotgg/t3code/pull/24116",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T12:39:08Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -505,15 +532,19 @@
           "title": "fix(git): allow opting into a non-interactive askpass helper",
           "url": "https://github.com/pingdotgg/t3code/pull/24105",
           "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
+          "createdAt": "2026-10-23T12:08:35Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-17T03:17:45Z"
         },
         {
           "number": 24100,
           "title": "fix(ssh): use the remote service home for launch and pairing",
           "url": "https://github.com/pingdotgg/t3code/pull/24100",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T12:01:13Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -521,7 +552,9 @@
           "title": "fix(web): avoid guessing local workspaces before settings load",
           "url": "https://github.com/pingdotgg/t3code/pull/24085",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T11:19:36Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -529,7 +562,9 @@
           "title": "fix(server): doctor can remove the legacy database on Windows",
           "url": "https://github.com/pingdotgg/t3code/pull/24078",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T10:42:13Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -537,7 +572,9 @@
           "title": "fix(cli): restore Windows desktop launcher console input",
           "url": "https://github.com/pingdotgg/t3code/pull/24070",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T10:18:30Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -545,7 +582,9 @@
           "title": "fix(server): keep worktrees containing nested repositories",
           "url": "https://github.com/pingdotgg/t3code/pull/24061",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T10:05:09Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -553,23 +592,29 @@
           "title": "fix(web): save auto-settle days after editing is complete",
           "url": "https://github.com/pingdotgg/t3code/pull/24051",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T09:55:14Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
           "number": 24045,
-          "title": "fix(web): keep the composer stable during horizontal table scrolling",
+          "title": "fix(web): horizontal table scrolling preserves timeline follow",
           "url": "https://github.com/pingdotgg/t3code/pull/24045",
           "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
+          "createdAt": "2026-10-23T09:29:43Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-11-14T09:08:12Z"
         },
         {
           "number": 24040,
           "title": "fix(mcp): preserve actionable device screenshot errors",
           "url": "https://github.com/pingdotgg/t3code/pull/24040",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T09:16:17Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -577,15 +622,19 @@
           "title": "fix(web): match macOS Option shortcuts to the active keyboard layout",
           "url": "https://github.com/pingdotgg/t3code/pull/24034",
           "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
+          "createdAt": "2026-10-23T09:06:07Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-11-23T06:22:35Z"
         },
         {
           "number": 24027,
           "title": "fix(server): discover iOS simulators before their first boot",
           "url": "https://github.com/pingdotgg/t3code/pull/24027",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T08:48:21Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -593,23 +642,29 @@
           "title": "fix(server): persist terminal output without rewriting all history",
           "url": "https://github.com/pingdotgg/t3code/pull/24019",
           "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
+          "createdAt": "2026-10-23T08:41:20Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-11-12T22:46:06Z"
         },
         {
           "number": 24012,
           "title": "fix(acp): preserve OMP single-choice questions and custom answers",
           "url": "https://github.com/pingdotgg/t3code/pull/24012",
           "author": "nateEc",
-          "state": "open",
-          "mergedAt": null
+          "createdAt": "2026-10-23T08:15:45Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-11-12T23:15:17Z"
         },
         {
           "number": 24009,
           "title": "fix(codex): check standalone updates against the native release channel",
           "url": "https://github.com/pingdotgg/t3code/pull/24009",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T08:06:40Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -617,7 +672,9 @@
           "title": "fix(provider): leave MacPorts-owned agent updates to MacPorts",
           "url": "https://github.com/pingdotgg/t3code/pull/24004",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T07:55:28Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -625,7 +682,9 @@
           "title": "fix(web): preserve unsaved queued-message edits across navigation",
           "url": "https://github.com/pingdotgg/t3code/pull/23990",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T07:47:35Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -633,7 +692,9 @@
           "title": "fix(opencode): preserve agent and reasoning options when steering",
           "url": "https://github.com/pingdotgg/t3code/pull/23981",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-23T07:25:52Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -641,7 +702,9 @@
           "title": "fix(server): clean partial Git packs after status fetch timeouts",
           "url": "https://github.com/pingdotgg/t3code/pull/20978",
           "author": "nateEc",
+          "createdAt": "2026-10-17T18:39:03Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -649,7 +712,9 @@
           "title": "fix(azure-devops): expose the latest source revision for review guides",
           "url": "https://github.com/pingdotgg/t3code/pull/20977",
           "author": "nateEc",
+          "createdAt": "2026-10-17T18:38:04Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-10-18T20:06:29Z"
         },
         {
@@ -657,7 +722,9 @@
           "title": "perf(server): skip idle port discovery on Linux and macOS",
           "url": "https://github.com/pingdotgg/t3code/pull/20975",
           "author": "nateEc",
+          "createdAt": "2026-10-17T18:36:46Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-10-18T19:18:31Z"
         },
         {
@@ -665,7 +732,9 @@
           "title": "fix(server): reap timed-out processes that ignore SIGTERM",
           "url": "https://github.com/pingdotgg/t3code/pull/20973",
           "author": "nateEc",
+          "createdAt": "2026-10-17T18:35:03Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -673,7 +742,9 @@
           "title": "fix(server): avoid the uresourced CPU loop in Linux service units",
           "url": "https://github.com/pingdotgg/t3code/pull/20968",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-17T18:32:14Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -681,7 +752,9 @@
           "title": "perf(provider): bound persisted session lookups",
           "url": "https://github.com/pingdotgg/t3code/pull/8909",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:51:37Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-09-02T00:43:43Z"
         },
         {
@@ -689,7 +762,9 @@
           "title": "fix(claude): isolate capability probe settings",
           "url": "https://github.com/pingdotgg/t3code/pull/8908",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:46:58Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -697,7 +772,9 @@
           "title": "fix(claude): isolate thread title generation",
           "url": "https://github.com/pingdotgg/t3code/pull/8907",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:43:44Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -705,7 +782,9 @@
           "title": "fix(cloud): back off relay connector restarts",
           "url": "https://github.com/pingdotgg/t3code/pull/8906",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:40:56Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -713,7 +792,9 @@
           "title": "fix(contracts): accept CLI event origins",
           "url": "https://github.com/pingdotgg/t3code/pull/8905",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:38:21Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-08-31T17:21:37Z"
         },
         {
@@ -721,7 +802,9 @@
           "title": "fix(web): hide invalid slash skill completions",
           "url": "https://github.com/pingdotgg/t3code/pull/8904",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:35:23Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-08-31T17:28:31Z"
         },
         {
@@ -729,7 +812,9 @@
           "title": "fix(chat): preserve assistant responses when folding",
           "url": "https://github.com/pingdotgg/t3code/pull/8903",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:30:29Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -737,7 +822,9 @@
           "title": "fix(web): preserve explicit preview navigation URLs",
           "url": "https://github.com/pingdotgg/t3code/pull/8902",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:23:44Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-09-03T16:32:41Z"
         },
         {
@@ -745,7 +832,9 @@
           "title": "fix(server): allow long thread IDs in HTTP routes",
           "url": "https://github.com/pingdotgg/t3code/pull/8898",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:01:24Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-08-31T23:38:20Z"
         },
         {
@@ -753,7 +842,9 @@
           "title": "fix(codex): accept rate limit errors on thread resume",
           "url": "https://github.com/pingdotgg/t3code/pull/8897",
           "author": "nateEc",
+          "createdAt": "2026-08-31T14:51:19Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-09-04T01:16:35Z"
         },
         {
@@ -761,7 +852,9 @@
           "title": "fix(web): warn before silent Windows updates",
           "url": "https://github.com/pingdotgg/t3code/pull/4350",
           "author": "nateEc",
+          "createdAt": "2026-07-23T09:10:55Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-23T12:36:56Z"
         },
         {
@@ -769,7 +862,9 @@
           "title": "perf(web): coalesce streaming Markdown renders",
           "url": "https://github.com/pingdotgg/t3code/pull/4349",
           "author": "nateEc",
+          "createdAt": "2026-07-23T09:07:22Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -777,7 +872,9 @@
           "title": "perf(server): bound OpenCode history hydration",
           "url": "https://github.com/pingdotgg/t3code/pull/4348",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:54:58Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -785,7 +882,9 @@
           "title": "fix(ssh): isolate managed tunnel processes",
           "url": "https://github.com/pingdotgg/t3code/pull/4347",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:48:32Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-08-04T13:34:24Z"
         },
         {
@@ -793,7 +892,9 @@
           "title": "perf(web): skip large sidebar collapse animations",
           "url": "https://github.com/pingdotgg/t3code/pull/4345",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:47:33Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -801,7 +902,9 @@
           "title": "fix(web): preserve Claude insight line breaks",
           "url": "https://github.com/pingdotgg/t3code/pull/4344",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:39:52Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-08-15T10:43:51Z"
         },
         {
@@ -809,7 +912,9 @@
           "title": "fix(desktop): recover zoom from the upper limit",
           "url": "https://github.com/pingdotgg/t3code/pull/4343",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:35:45Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -817,7 +922,9 @@
           "title": "fix(web): roll back timed-out preview resizes",
           "url": "https://github.com/pingdotgg/t3code/pull/4341",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:32:38Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -825,7 +932,9 @@
           "title": "perf(server): reduce Windows WMI polling",
           "url": "https://github.com/pingdotgg/t3code/pull/4339",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:26:41Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -833,7 +942,9 @@
           "title": "fix(server): clean status fetch temporary packs",
           "url": "https://github.com/pingdotgg/t3code/pull/4338",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:23:48Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -841,7 +952,9 @@
           "title": "fix(web): inset Windows desktop scrollbars from resize edge",
           "url": "https://github.com/pingdotgg/t3code/pull/4097",
           "author": "nateEc",
+          "createdAt": "2026-07-17T18:04:11Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-17T19:52:43Z"
         },
         {
@@ -849,7 +962,9 @@
           "title": "fix(server): resolve Claude user input prompts on stop",
           "url": "https://github.com/pingdotgg/t3code/pull/4096",
           "author": "nateEc",
+          "createdAt": "2026-07-17T18:00:32Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -857,28 +972,1573 @@
           "title": "fix(server): stop restoring stale OpenCode models",
           "url": "https://github.com/pingdotgg/t3code/pull/4095",
           "author": "nateEc",
+          "createdAt": "2026-07-17T17:53:12Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-22T13:57:30Z"
+        }
+      ]
+    },
+    {
+      "name": "OpenTV",
+      "repo": "nexu-io/opentv",
+      "focus": "Imports, canvas saves & exports",
+      "accent": "#7ECBB9",
+      "asset": "opentv",
+      "merged": 21,
+      "open": 17,
+      "drafts": 0,
+      "totalAuthored": 39,
+      "sourceQuery": "https://github.com/nexu-io/opentv/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 976,
+          "title": "fix(entities): preserve canvas edits while character sheets are prepared",
+          "url": "https://github.com/nexu-io/opentv/pull/976",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T23:05:04Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 975,
+          "title": "fix(mcp): keep imported files when the canvas is saved but project metadata fails",
+          "url": "https://github.com/nexu-io/opentv/pull/975",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:59:41Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T06:44:58Z"
+        },
+        {
+          "number": 973,
+          "title": "test(migration): interrupt the copy worker at the ownership boundary",
+          "url": "https://github.com/nexu-io/opentv/pull/973",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:50:33Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:24:53Z"
+        },
+        {
+          "number": 972,
+          "title": "test(remake): wait for the pending order control in the recovery case",
+          "url": "https://github.com/nexu-io/opentv/pull/972",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:45:52Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T00:12:06Z"
+        },
+        {
+          "number": 970,
+          "title": "fix(media): retire verified generated subtitles when replacing a video without cues",
+          "url": "https://github.com/nexu-io/opentv/pull/970",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:33:54Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 967,
+          "title": "fix(templates): publish and verify the Prism preview through versioned operations",
+          "url": "https://github.com/nexu-io/opentv/pull/967",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:18:31Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:05:36Z"
+        },
+        {
+          "number": 966,
+          "title": "perf(test): reuse compiled modules within each offline Node run",
+          "url": "https://github.com/nexu-io/opentv/pull/966",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:10:54Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:02:34Z"
+        },
+        {
+          "number": 964,
+          "title": "fix(templates): keep cleared dialogue blank in all four night ferry exports",
+          "url": "https://github.com/nexu-io/opentv/pull/964",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T22:08:44Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-26T23:23:09Z"
+        },
+        {
+          "number": 962,
+          "title": "test(agents): allow a temporary macOS home without a default keychain",
+          "url": "https://github.com/nexu-io/opentv/pull/962",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T21:58:19Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-26T23:23:09Z"
+        },
+        {
+          "number": 961,
+          "title": "feat(templates): reuse a product shot or character sheet across vertical edits",
+          "url": "https://github.com/nexu-io/opentv/pull/961",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T21:35:47Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 959,
+          "title": "feat(examples): add penthouse, throne hall and rooftop helipad sets",
+          "url": "https://github.com/nexu-io/opentv/pull/959",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T21:17:40Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:24:53Z"
+        },
+        {
+          "number": 958,
+          "title": "fix(canvas): leave music presets unselected when no duration is specified",
+          "url": "https://github.com/nexu-io/opentv/pull/958",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T21:07:45Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-26T22:07:44Z"
+        },
+        {
+          "number": 956,
+          "title": "feat(templates): share one night ferry shot across four captioned dubs",
+          "url": "https://github.com/nexu-io/opentv/pull/956",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:51:30Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-26T22:02:12Z"
+        },
+        {
+          "number": 954,
+          "title": "fix(providers): save complete image batches alongside auxiliary ComfyUI and FreeVideo outputs",
+          "url": "https://github.com/nexu-io/opentv/pull/954",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:44:29Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 951,
+          "title": "fix(mcp): keep custom launcher paths and per-client loopback endpoints",
+          "url": "https://github.com/nexu-io/opentv/pull/951",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:35:13Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 948,
+          "title": "fix(media): accept padded PNG portraits without relaxing strict decoding",
+          "url": "https://github.com/nexu-io/opentv/pull/948",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:24:49Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 946,
+          "title": "test(offline): isolate local agent discovery and reuse resolved media executables",
+          "url": "https://github.com/nexu-io/opentv/pull/946",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:23:50Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-26T21:21:17Z"
+        },
+        {
+          "number": 942,
+          "title": "fix(editor): preserve the last frame and render transitions on FFmpeg 7.1",
+          "url": "https://github.com/nexu-io/opentv/pull/942",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:06:55Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 941,
+          "title": "docs(mcp): keep desktop setup at the repository root and show one host per command",
+          "url": "https://github.com/nexu-io/opentv/pull/941",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T20:03:26Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:42:28Z"
+        },
+        {
+          "number": 939,
+          "title": "fix(templates): preserve shot captions and voice cues when reusing a canvas",
+          "url": "https://github.com/nexu-io/opentv/pull/939",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:57:31Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 936,
+          "title": "docs(i18n): add a Brazilian Portuguese README and language links",
+          "url": "https://github.com/nexu-io/opentv/pull/936",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:52:28Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:05:36Z"
+        },
+        {
+          "number": 935,
+          "title": "feat(providers): run a user-bound ComfyUI graph on a RunPod Serverless worker",
+          "url": "https://github.com/nexu-io/opentv/pull/935",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:42:18Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 933,
+          "title": "feat(providers): add direct Replicate image, video and lip-sync predictions",
+          "url": "https://github.com/nexu-io/opentv/pull/933",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:31:34Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 931,
+          "title": "fix(providers): validate local image and video reference slots before uploading",
+          "url": "https://github.com/nexu-io/opentv/pull/931",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:20:15Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 930,
+          "title": "ci(docs): run README checks for Traditional Chinese edits",
+          "url": "https://github.com/nexu-io/opentv/pull/930",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:17:56Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:54:25Z"
+        },
+        {
+          "number": 927,
+          "title": "fix(skills): preserve the bundled adaptation guide across custom imports",
+          "url": "https://github.com/nexu-io/opentv/pull/927",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:11:23Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T06:44:58Z"
+        },
+        {
+          "number": 926,
+          "title": "fix(desktop): ignore delayed notifications for the completed library write probe",
+          "url": "https://github.com/nexu-io/opentv/pull/926",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:11:00Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:05:36Z"
+        },
+        {
+          "number": 925,
+          "title": "fix(voice): connect Voice Companion to configured IPv6 loopback ASR",
+          "url": "https://github.com/nexu-io/opentv/pull/925",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:04:57Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:24:53Z"
+        },
+        {
+          "number": 923,
+          "title": "feat(i18n): add Spanish to Studio and desktop language preferences",
+          "url": "https://github.com/nexu-io/opentv/pull/923",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T19:01:07Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 922,
+          "title": "feat(skills): create a local skill directly in Studio",
+          "url": "https://github.com/nexu-io/opentv/pull/922",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:55:48Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:14:09Z"
+        },
+        {
+          "number": 914,
+          "title": "docs(i18n): add the Traditional Chinese README and link every language",
+          "url": "https://github.com/nexu-io/opentv/pull/914",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:18:44Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-26T19:10:46Z"
+        },
+        {
+          "number": 913,
+          "title": "fix(workflows): use the current manual storyboard brief for connected images",
+          "url": "https://github.com/nexu-io/opentv/pull/913",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:13:41Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 911,
+          "title": "feat(providers): support direct ElevenLabs voiceovers with a per-shot voice ID",
+          "url": "https://github.com/nexu-io/opentv/pull/911",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T18:04:20Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 909,
+          "title": "feat(skills): block a Stage3D action beat for two illustrated panels",
+          "url": "https://github.com/nexu-io/opentv/pull/909",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:56:05Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T07:02:34Z"
+        },
+        {
+          "number": 908,
+          "title": "feat(templates): add The Deciding Vote, a vertical boardroom revenge short",
+          "url": "https://github.com/nexu-io/opentv/pull/908",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:48:27Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 907,
+          "title": "feat(examples): add a hospital corridor for a two-camera dolly exercise",
+          "url": "https://github.com/nexu-io/opentv/pull/907",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:42:57Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T06:27:35Z"
+        },
+        {
+          "number": 906,
+          "title": "fix(providers): recognize Agnes video models at the official root URLs",
+          "url": "https://github.com/nexu-io/opentv/pull/906",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:38:39Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 905,
+          "title": "fix(canvas): keep a manual pan in place and fade controls during drags",
+          "url": "https://github.com/nexu-io/opentv/pull/905",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:38:05Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 904,
+          "title": "fix(entities): stop creating demo characters when script extraction finds no cast",
+          "url": "https://github.com/nexu-io/opentv/pull/904",
+          "author": "nateEc",
+          "createdAt": "2026-12-26T17:24:46Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Orca",
+      "repo": "stablyai/orca",
+      "focus": "SSH hosts & model names",
+      "accent": "#F4C965",
+      "asset": "orca",
+      "merged": 2,
+      "open": 28,
+      "drafts": 0,
+      "totalAuthored": 30,
+      "sourceQuery": "https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 85927,
+          "title": "feat(chat): allow opting a project out of bare GitHub links",
+          "url": "https://github.com/stablyai/orca/pull/85927",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:39:56Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85924,
+          "title": "feat(sidebar): remember right panel width by project",
+          "url": "https://github.com/stablyai/orca/pull/85924",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:37:22Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85919,
+          "title": "feat(bots): show the wait condition below Waiting item titles",
+          "url": "https://github.com/stablyai/orca/pull/85919",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:31:41Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85904,
+          "title": "feat(chat): let local images and HTML open in system apps",
+          "url": "https://github.com/stablyai/orca/pull/85904",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:26:31Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85891,
+          "title": "feat(chat): offer message rail search on hover from four prompts",
+          "url": "https://github.com/stablyai/orca/pull/85891",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:21:37Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85889,
+          "title": "feat(chat): let each automation open its result cards by default",
+          "url": "https://github.com/stablyai/orca/pull/85889",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:19:20Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85885,
+          "title": "feat(linear): surface open blockers in issue lists and boards",
+          "url": "https://github.com/stablyai/orca/pull/85885",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:15:19Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85881,
+          "title": "feat(linear): combine text search with issue attribute filters",
+          "url": "https://github.com/stablyai/orca/pull/85881",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:12:26Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85869,
+          "title": "feat(chat): offer labeled reasoning effort buttons in model pickers",
+          "url": "https://github.com/stablyai/orca/pull/85869",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:07:14Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85862,
+          "title": "feat(telegram): let each bot turn off pickup reactions",
+          "url": "https://github.com/stablyai/orca/pull/85862",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T05:04:49Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85859,
+          "title": "feat(linear): group the issue list and board by project, label or cycle",
+          "url": "https://github.com/stablyai/orca/pull/85859",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:57:40Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85855,
+          "title": "feat(settings): preview terminal scrolling next to the speed sliders",
+          "url": "https://github.com/stablyai/orca/pull/85855",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:53:18Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85844,
+          "title": "feat(tabs): show opening time when hovering same-name session tabs",
+          "url": "https://github.com/stablyai/orca/pull/85844",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:45:13Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85841,
+          "title": "feat(sidebar): let people name their Bots section",
+          "url": "https://github.com/stablyai/orca/pull/85841",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:42:07Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85840,
+          "title": "fix(ssh): show the full host label in the settings list",
+          "url": "https://github.com/stablyai/orca/pull/85840",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:40:28Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T05:50:49Z"
+        },
+        {
+          "number": 85825,
+          "title": "feat(sidebar): offer high-contrast symbols for requests and unread replies",
+          "url": "https://github.com/stablyai/orca/pull/85825",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:37:14Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85819,
+          "title": "feat(notifications): dismiss the hovered toast with the close tab shortcut",
+          "url": "https://github.com/stablyai/orca/pull/85819",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:32:17Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85794,
+          "title": "feat(terminal): optionally open new terminals after the active tab",
+          "url": "https://github.com/stablyai/orca/pull/85794",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:22:42Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85783,
+          "title": "feat(source-control): optionally default to uncommitted changes",
+          "url": "https://github.com/stablyai/orca/pull/85783",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:16:41Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85778,
+          "title": "feat(chat): offer larger uncropped image previews",
+          "url": "https://github.com/stablyai/orca/pull/85778",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:13:01Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85774,
+          "title": "feat(review): optionally keep sent review notes at their anchors",
+          "url": "https://github.com/stablyai/orca/pull/85774",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:10:03Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85768,
+          "title": "feat(status-bar): let users align the usage meters to the right",
+          "url": "https://github.com/stablyai/orca/pull/85768",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:05:16Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85764,
+          "title": "feat(cli): list agent accounts on a named paired environment",
+          "url": "https://github.com/stablyai/orca/pull/85764",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T04:02:11Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85757,
+          "title": "feat(sidebar): open a terminal on double-click below the workspace list",
+          "url": "https://github.com/stablyai/orca/pull/85757",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T03:58:35Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85755,
+          "title": "feat(sidebar): make double-clicking a workspace to open details opt-in",
+          "url": "https://github.com/stablyai/orca/pull/85755",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T03:54:14Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85748,
+          "title": "feat(jira): show linked workspaces and reviews in issue details",
+          "url": "https://github.com/stablyai/orca/pull/85748",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T03:48:24Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85745,
+          "title": "feat(native-chat): show the choices behind answered questions",
+          "url": "https://github.com/stablyai/orca/pull/85745",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T03:45:08Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85741,
+          "title": "fix(chat): auto-dismiss successful session handoff notifications",
+          "url": "https://github.com/stablyai/orca/pull/85741",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T03:41:37Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 85738,
+          "title": "fix(claude): name model aliases when the CLI displays a raw route",
+          "url": "https://github.com/stablyai/orca/pull/85738",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T03:38:47Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-12-27T05:05:36Z"
+        },
+        {
+          "number": 85733,
+          "title": "feat(native-chat): open Claude Artifacts from the slash menu",
+          "url": "https://github.com/stablyai/orca/pull/85733",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T03:34:02Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "TeamAI CLI",
+      "repo": "Tencent/teamai-cli",
+      "focus": "Hooks, diagnostics & PR reviews",
+      "accent": "#7ECBB9",
+      "asset": "teamai-cli",
+      "merged": 44,
+      "open": 0,
+      "drafts": 0,
+      "totalAuthored": 52,
+      "sourceQuery": "https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 1449,
+          "title": "ci(review): fetch complete base history for exact PR diffs",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1449",
+          "author": "nateEc",
+          "createdAt": "2026-10-27T04:13:07Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-27T08:35:22Z"
+        },
+        {
+          "number": 1431,
+          "title": "fix(doctor): reject invalid saved hook launcher paths",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1431",
+          "author": "nateEc",
+          "createdAt": "2026-10-26T16:24:59Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-27T07:30:54Z"
+        },
+        {
+          "number": 1409,
+          "title": "fix(doctor): accept live hook launchers from another CLI installation",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1409",
+          "author": "nateEc",
+          "createdAt": "2026-10-26T04:39:36Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-26T08:33:16Z"
+        },
+        {
+          "number": 1374,
+          "title": "fix(recall): judge native Stop replies from session recall evidence",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1374",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T04:50:45Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-25T22:10:18Z"
+        },
+        {
+          "number": 1373,
+          "title": "fix(models): follow the recorded CodeBuddy configuration home",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1373",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T04:50:40Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-25T09:21:31Z"
+        },
+        {
+          "number": 1372,
+          "title": "fix(omp): launch extension callbacks through the installed CLI",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1372",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T04:50:35Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-25T09:21:42Z"
+        },
+        {
+          "number": 1371,
+          "title": "fix(codebuddy): follow the recorded home for hooks",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1371",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T04:50:30Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 1370,
+          "title": "fix(muse): follow the recorded home for hook settings",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1370",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T04:50:24Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 1369,
+          "title": "fix(opencode): follow the recorded configuration home for plugins",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1369",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T04:01:36Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 1368,
+          "title": "fix(pi): follow the recorded home for hook extensions",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1368",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T04:00:44Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 1367,
+          "title": "fix(hermes): launch plugin and status hook through the installed CLI",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1367",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T04:00:18Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-26T18:18:01Z"
+        },
+        {
+          "number": 1366,
+          "title": "fix(models): follow the recorded Muse configuration home",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1366",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T03:56:16Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-25T09:21:20Z"
+        },
+        {
+          "number": 1365,
+          "title": "fix(pi): launch hooks through the installed Node entry",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1365",
+          "author": "nateEc",
+          "createdAt": "2026-10-25T03:55:11Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-25T09:18:34Z"
+        },
+        {
+          "number": 1349,
+          "title": "test(isolation): reject temporary directories inside Git checkouts",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1349",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T12:39:28Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T16:16:26Z"
+        },
+        {
+          "number": 1347,
+          "title": "fix(session): match CodeBuddy long project directory names",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1347",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T12:26:39Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T16:16:14Z"
+        },
+        {
+          "number": 1346,
+          "title": "fix(mcp): keep Muse ownership across JSON key reordering",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1346",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T12:26:35Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-26T07:57:48Z"
+        },
+        {
+          "number": 1345,
+          "title": "fix(mcp): preserve Muse-saved entries during reconciliation",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1345",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T12:26:31Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T16:16:01Z"
+        },
+        {
+          "number": 1344,
+          "title": "fix(init): anchor workspace onboarding to repository roots",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1344",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T12:26:27Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T18:40:16Z"
+        },
+        {
+          "number": 1343,
+          "title": "fix(doctor): detect oversized ZCode hook rule replies",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1343",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:57:54Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T18:33:20Z"
+        },
+        {
+          "number": 1342,
+          "title": "fix(ai): preserve stdout errors and exit diagnostics",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1342",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:57:50Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T14:10:15Z"
+        },
+        {
+          "number": 1341,
+          "title": "fix(kiro): use standalone V3 session-start hooks",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1341",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:57:46Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-26T12:45:14Z"
+        },
+        {
+          "number": 1340,
+          "title": "fix(pi): deliver user context to active override files",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1340",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:57:42Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-26T07:24:45Z"
+        },
+        {
+          "number": 1339,
+          "title": "fix(push): preserve placed-agent history during format conversion",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1339",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:57:38Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-26T15:23:39Z"
+        },
+        {
+          "number": 1337,
+          "title": "fix(hooks): recover dispatch from a removed working directory",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1337",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:21:05Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-26T07:29:41Z"
+        },
+        {
+          "number": 1336,
+          "title": "fix(hooks): launch OpenCode through the installed Node entry",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1336",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:21:01Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T17:56:47Z"
+        },
+        {
+          "number": 1335,
+          "title": "fix(doctor): report blocked skill directories and preserve them on uninstall",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1335",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:20:57Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-26T12:04:16Z"
+        },
+        {
+          "number": 1334,
+          "title": "fix(session): serialize archive publication and roll back failed saves",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1334",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:20:53Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T12:50:54Z"
+        },
+        {
+          "number": 1333,
+          "title": "fix(push): guard stale self-mode skill directories",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1333",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T11:20:45Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T18:33:28Z"
+        },
+        {
+          "number": 1332,
+          "title": "fix(doctor): report OpenClaw bootstrap file truncation",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1332",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T10:50:22Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T12:50:46Z"
+        },
+        {
+          "number": 1331,
+          "title": "fix(doctor): check the complete Hermes SOUL read budget",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1331",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T10:50:18Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T18:33:36Z"
+        },
+        {
+          "number": 1330,
+          "title": "fix(hooks): use the HOME ZCode config in self scope",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1330",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T10:50:13Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T12:50:38Z"
+        },
+        {
+          "number": 1329,
+          "title": "feat(push): support explicitly shared-root resources",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1329",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T10:50:09Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T18:26:13Z"
+        },
+        {
+          "number": 1328,
+          "title": "fix(init): preserve worktrees when replacing a team clone",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1328",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T10:49:55Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 1319,
+          "title": "fix(mcp): retain Muse ownership after inferred stdio saves",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1319",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T09:37:11Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T11:33:46Z"
+        },
+        {
+          "number": 1318,
+          "title": "fix(git-exclude): classify internal Claude instruction files",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1318",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T09:36:44Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T11:33:22Z"
+        },
+        {
+          "number": 1317,
+          "title": "fix(hooks): run POSIX DSH hooks without login profiles",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1317",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T09:36:41Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T18:19:01Z"
+        },
+        {
+          "number": 1316,
+          "title": "fix(hooks): keep ZCode replies free of login shell output",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1316",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T09:36:37Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T18:18:54Z"
+        },
+        {
+          "number": 1315,
+          "title": "fix(session): preserve Buddy drive letters in project directories",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1315",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T09:36:33Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T11:33:10Z"
+        },
+        {
+          "number": 1311,
+          "title": "fix(hermes): quote managed hook script paths",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1311",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T08:58:49Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T11:33:34Z"
+        },
+        {
+          "number": 1310,
+          "title": "fix(skills): isolate files blocking tool skill directories",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1310",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T08:57:24Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T10:18:49Z"
+        },
+        {
+          "number": 1309,
+          "title": "fix(cli): explain unavailable working directories before migration",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1309",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T08:57:23Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T10:18:01Z"
+        },
+        {
+          "number": 1308,
+          "title": "fix(ai): invoke OpenClaw through its agent command",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1308",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T08:57:23Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T10:17:50Z"
+        },
+        {
+          "number": 1307,
+          "title": "fix(openclaw): launch hooks through the installed Node entry",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1307",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T08:57:21Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T10:18:13Z"
+        },
+        {
+          "number": 1306,
+          "title": "feat(workflow): add durable pull request delivery",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1306",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T08:13:28Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T21:43:14Z"
+        },
+        {
+          "number": 1304,
+          "title": "feat(workflow): add session discovery and managed public leases",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1304",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T07:35:51Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-26T03:44:09Z"
+        },
+        {
+          "number": 1303,
+          "title": "feat(workflow): enforce scoped requirements and execution limits",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1303",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T07:07:42Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T19:44:13Z"
+        },
+        {
+          "number": 1302,
+          "title": "refactor(session): centralize migration results and archive ownership",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1302",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T06:51:00Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-23T10:19:03Z"
+        },
+        {
+          "number": 1301,
+          "title": "perf(search): reuse unchanged index source entries",
+          "url": "https://github.com/Tencent/teamai-cli/pull/1301",
+          "author": "nateEc",
+          "createdAt": "2026-10-23T06:32:06Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-10-24T19:33:32Z"
+        },
+        {
+          "number": 469,
+          "title": "refactor(providers): 统一 Git 与 HTTP 资源后端",
+          "url": "https://github.com/Tencent/teamai-cli/pull/469",
+          "author": "nateEc",
+          "createdAt": "2026-09-09T14:39:51Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 468,
+          "title": "feat(metrics): 增加可信的会话与成本趋势",
+          "url": "https://github.com/Tencent/teamai-cli/pull/468",
+          "author": "nateEc",
+          "createdAt": "2026-09-09T14:39:47Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-09-10T02:36:44Z"
+        },
+        {
+          "number": 467,
+          "title": "fix(recall): 同步清理已删除的团队经验",
+          "url": "https://github.com/Tencent/teamai-cli/pull/467",
+          "author": "nateEc",
+          "createdAt": "2026-09-09T14:39:45Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 466,
+          "title": "fix: 修复经验镜像与会话趋势并统一资源后端",
+          "url": "https://github.com/Tencent/teamai-cli/pull/466",
+          "author": "nateEc",
+          "createdAt": "2026-09-09T14:23:23Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Cherry Studio",
+      "repo": "CherryHQ/cherry-studio",
+      "focus": "Agent sessions & knowledge bases",
+      "accent": "#B7C9FD",
+      "asset": "cherry-studio",
+      "merged": 0,
+      "open": 21,
+      "drafts": 21,
+      "totalAuthored": 21,
+      "sourceQuery": "https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 30498,
+          "title": "fix(agents): preview affected sessions before deleting a sidebar project",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30498",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:45:43Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30497,
+          "title": "fix(agent): explain when a recognized /compact becomes unavailable",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30497",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:40:34Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30495,
+          "title": "fix(agent): let Delete remove a withdrawn follow-up without unlocking active inputs",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30495",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:36:49Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30493,
+          "title": "fix(settings): explain which chats use the compression model and threshold",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30493",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:31:48Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30491,
+          "title": "fix(knowledge): keep valid bases visible alongside malformed IDs",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30491",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:28:43Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30488,
+          "title": "fix(agent-runtime): explain missing Pi Durable entry IDs on reopen",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30488",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:23:28Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30487,
+          "title": "fix(chat): offer a recovery path for rejected tool schema keywords",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30487",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:17:25Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30485,
+          "title": "fix(chat): explain Qwen thinking and result format rejections",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30485",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:13:27Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30484,
+          "title": "fix(provider): retain Vercel model metadata and route SubQ effort to the model",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30484",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:09:23Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30483,
+          "title": "fix(tasks): stop linking to removed reports in shared conversations",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30483",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T09:02:12Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30482,
+          "title": "fix(chat): retry inline images rejected by the AWS Quick frame limit",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30482",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:58:34Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30481,
+          "title": "fix(ai-sdk): preserve tools when a provider explicitly requires non-streaming",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30481",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:51:58Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30480,
+          "title": "fix(gemini): identify skipped MCP tools by server and tool name",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30480",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:48:52Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30479,
+          "title": "fix(workbench): keep bottom launcher focus with the terminal hint open",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30479",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:45:06Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30478,
+          "title": "fix(agent): cap the purpose field in the creation dialog",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30478",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:41:25Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30477,
+          "title": "fix(chat): keep the selected provider when reopening a draft",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30477",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:38:03Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30476,
+          "title": "fix(menu): reload the focused host after leaving a mini app",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30476",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:32:59Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30474,
+          "title": "fix(agents): preserve low quota contrast on grouped chip hover",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30474",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:17:57Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30473,
+          "title": "fix(chat): reveal clipped task names on the scheduled report marker",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30473",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:14:31Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30472,
+          "title": "fix(agents): remove a duplicate pending handoff during a reply",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30472",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:12:17Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        },
+        {
+          "number": 30469,
+          "title": "fix(ai-sdk): classify streamed 413 errors as provider payload failures",
+          "url": "https://github.com/CherryHQ/cherry-studio/pull/30469",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:03:51Z",
+          "state": "open",
+          "isDraft": true,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "HyperFrames",
+      "repo": "heygen-com/hyperframes",
+      "focus": "Media relinking & timeline edits",
+      "accent": "#F4C965",
+      "asset": "hyperframes",
+      "merged": 0,
+      "open": 5,
+      "drafts": 0,
+      "totalAuthored": 5,
+      "sourceQuery": "https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 11073,
+          "title": "fix(studio): stop the edit bench waiting for a file event missed across reload",
+          "url": "https://github.com/heygen-com/hyperframes/pull/11073",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:28:02Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11072,
+          "title": "feat(engine): let callers set the bitrate of the mixed AAC sidecar",
+          "url": "https://github.com/heygen-com/hyperframes/pull/11072",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:22:27Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11071,
+          "title": "docs(captions): distinguish Neon Glow's resting words from unreadable highlights",
+          "url": "https://github.com/heygen-com/hyperframes/pull/11071",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:17:37Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11070,
+          "title": "fix(share): report local candidates for each group of missing sources",
+          "url": "https://github.com/heygen-com/hyperframes/pull/11070",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:10:14Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 11068,
+          "title": "fix(parsers): keep Recast splits from moving expressions out of scope",
+          "url": "https://github.com/heygen-com/hyperframes/pull/11068",
+          "author": "nateEc",
+          "createdAt": "2026-12-27T08:04:01Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
         }
       ]
     },
     {
       "name": "Hermes Agent",
       "repo": "NousResearch/hermes-agent",
-      "focus": "Gateway, desktop & tool policy",
-      "accent": "#F4C965",
+      "focus": "Remote workspaces & tools",
+      "accent": "#9AB7F0",
       "asset": "hermes-agent",
       "merged": 1,
-      "open": 9,
+      "open": 8,
+      "drafts": 0,
       "totalAuthored": 27,
-      "sourceQuery": "https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AnateEc",
+      "sourceQuery": "https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
       "pullRequests": [
         {
           "number": 140705,
           "title": "fix(kanban): allow blocked diagnostics to ignore automation authors",
           "url": "https://github.com/NousResearch/hermes-agent/pull/140705",
           "author": "nateEc",
+          "createdAt": "2026-10-17T18:43:46Z",
           "state": "open",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -886,7 +2546,9 @@
           "title": "fix(gateway): validate container workspaces in their own namespace",
           "url": "https://github.com/NousResearch/hermes-agent/pull/140703",
           "author": "nateEc",
+          "createdAt": "2026-10-17T18:41:50Z",
           "state": "open",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -894,15 +2556,19 @@
           "title": "fix(tools): apply managed config to per-turn terminal policy",
           "url": "https://github.com/NousResearch/hermes-agent/pull/140698",
           "author": "nateEc",
+          "createdAt": "2026-10-17T18:37:09Z",
           "state": "open",
+          "isDraft": false,
           "mergedAt": null
         },
         {
           "number": 140695,
-          "title": "fix(gateway): preserve Unicode Windows launcher paths and identity",
+          "title": "fix(gateway): preserve Unicode paths in Windows CMD launchers",
           "url": "https://github.com/NousResearch/hermes-agent/pull/140695",
           "author": "nateEc",
+          "createdAt": "2026-10-17T18:35:04Z",
           "state": "open",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -910,7 +2576,9 @@
           "title": "fix(gateway): return delegated results before background tasks finish",
           "url": "https://github.com/NousResearch/hermes-agent/pull/140691",
           "author": "nateEc",
-          "state": "open",
+          "createdAt": "2026-10-17T18:31:03Z",
+          "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -918,7 +2586,9 @@
           "title": "fix(mem0): preserve compatible installed releases",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99557",
           "author": "nateEc",
+          "createdAt": "2026-08-31T16:22:17Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -926,7 +2596,9 @@
           "title": "fix(simplex): report disconnected message delivery",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99550",
           "author": "nateEc",
+          "createdAt": "2026-08-31T16:15:03Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -934,7 +2606,9 @@
           "title": "fix(titles): remove copyable few-shot examples",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99548",
           "author": "nateEc",
+          "createdAt": "2026-08-31T16:13:09Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -942,7 +2616,9 @@
           "title": "fix(desktop): browse SSH-backed workspaces remotely",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99538",
           "author": "nateEc",
+          "createdAt": "2026-08-31T16:01:45Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-09-29T20:28:20Z"
         },
         {
@@ -950,7 +2626,9 @@
           "title": "fix(desktop): recover after late local backend readiness (#98124)",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99530",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:55:10Z",
           "state": "open",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -958,7 +2636,9 @@
           "title": "fix(kanban): respect disabled review skills",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99508",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:41:27Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -966,7 +2646,9 @@
           "title": "fix(compression): honor custom provider context windows",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99501",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:37:02Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -974,7 +2656,9 @@
           "title": "fix(profiles): hide internal directories from roster",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99495",
           "author": "nateEc",
+          "createdAt": "2026-08-31T15:32:40Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -982,7 +2666,9 @@
           "title": "fix(desktop): reset stream state for new turns",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99468",
           "author": "nateEc",
+          "createdAt": "2026-08-31T14:59:21Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -990,7 +2676,9 @@
           "title": "fix(gemini): inline local schema refs for legacy API surfaces",
           "url": "https://github.com/NousResearch/hermes-agent/pull/99462",
           "author": "nateEc",
+          "createdAt": "2026-08-31T14:47:11Z",
           "state": "open",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -998,7 +2686,9 @@
           "title": "fix(agent): race Codex IPv6 and IPv4 connections",
           "url": "https://github.com/NousResearch/hermes-agent/pull/70007",
           "author": "nateEc",
+          "createdAt": "2026-07-23T09:18:05Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1006,7 +2696,9 @@
           "title": "fix(desktop): preserve free text after steer completion",
           "url": "https://github.com/NousResearch/hermes-agent/pull/70000",
           "author": "nateEc",
+          "createdAt": "2026-07-23T09:06:20Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1014,7 +2706,9 @@
           "title": "fix(matrix): honor profile secrets during adapter checks",
           "url": "https://github.com/NousResearch/hermes-agent/pull/69995",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:53:36Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1022,7 +2716,9 @@
           "title": "fix(models): resolve plugin-only providers during switches",
           "url": "https://github.com/NousResearch/hermes-agent/pull/69993",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:51:10Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1030,7 +2726,9 @@
           "title": "fix(terminal): avoid Windows pipe close deadlock",
           "url": "https://github.com/NousResearch/hermes-agent/pull/69986",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:43:46Z",
           "state": "open",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1038,7 +2736,9 @@
           "title": "fix(desktop): release update gate after success",
           "url": "https://github.com/NousResearch/hermes-agent/pull/69985",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:40:28Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1046,7 +2746,9 @@
           "title": "fix(telegram): align standalone media upload timeout with gateway",
           "url": "https://github.com/NousResearch/hermes-agent/pull/69984",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:38:00Z",
           "state": "open",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1054,7 +2756,9 @@
           "title": "fix(acp): discard stale route when provider is unknown",
           "url": "https://github.com/NousResearch/hermes-agent/pull/69977",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:28:11Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1062,7 +2766,9 @@
           "title": "fix(windows): preserve writes across sharing violations",
           "url": "https://github.com/NousResearch/hermes-agent/pull/69975",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:25:56Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1070,7 +2776,9 @@
           "title": "fix(agent): fail fast on slow /models auth errors",
           "url": "https://github.com/NousResearch/hermes-agent/pull/69971",
           "author": "nateEc",
+          "createdAt": "2026-07-23T08:22:53Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1078,7 +2786,9 @@
           "title": "fix(feishu): preserve profile scope for SDK-thread callbacks",
           "url": "https://github.com/NousResearch/hermes-agent/pull/63962",
           "author": "nateEc",
+          "createdAt": "2026-07-13T20:32:19Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         },
         {
@@ -1086,7 +2796,9 @@
           "title": "fix(memory): scope Mem0 Qdrant storage to the active profile",
           "url": "https://github.com/NousResearch/hermes-agent/pull/63961",
           "author": "nateEc",
+          "createdAt": "2026-07-13T20:31:53Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": null
         }
       ]
@@ -1094,20 +2806,23 @@
     {
       "name": "MetaBot",
       "repo": "xvirobotics/metabot",
-      "focus": "Runtime, safety & setup",
-      "accent": "#B3C9C0",
+      "focus": "Session recovery & setup",
+      "accent": "#7ECBB9",
       "asset": "metabot",
       "merged": 9,
       "open": 0,
+      "drafts": 0,
       "totalAuthored": 9,
-      "sourceQuery": "https://github.com/xvirobotics/metabot/pulls?q=is%3Apr+author%3AnateEc",
+      "sourceQuery": "https://github.com/xvirobotics/metabot/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
       "pullRequests": [
         {
           "number": 361,
           "title": "fix(installer): pin Windows CLI wrappers to Git Bash",
           "url": "https://github.com/xvirobotics/metabot/pull/361",
           "author": "nateEc",
+          "createdAt": "2026-07-24T06:36:37Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-08-08T06:27:59Z"
         },
         {
@@ -1115,7 +2830,9 @@
           "title": "fix(installer): verify Windows bridge startup",
           "url": "https://github.com/xvirobotics/metabot/pull/360",
           "author": "nateEc",
+          "createdAt": "2026-07-24T06:36:34Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-25T02:06:58Z"
         },
         {
@@ -1123,7 +2840,9 @@
           "title": "fix(bridge): reserve chats while tasks are starting",
           "url": "https://github.com/xvirobotics/metabot/pull/359",
           "author": "nateEc",
+          "createdAt": "2026-07-24T06:35:10Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-25T02:02:37Z"
         },
         {
@@ -1131,7 +2850,9 @@
           "title": "fix(session): block resume picker while tasks are active",
           "url": "https://github.com/xvirobotics/metabot/pull/358",
           "author": "nateEc",
+          "createdAt": "2026-07-24T06:33:09Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-25T02:04:44Z"
         },
         {
@@ -1139,7 +2860,9 @@
           "title": "fix(kimi): avoid replaying non-idempotent daemon requests",
           "url": "https://github.com/xvirobotics/metabot/pull/357",
           "author": "nateEc",
+          "createdAt": "2026-07-24T06:32:52Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-25T02:00:10Z"
         },
         {
@@ -1147,7 +2870,9 @@
           "title": "fix(installer): persist the selected engine for every bot platform",
           "url": "https://github.com/xvirobotics/metabot/pull/334",
           "author": "nateEc",
+          "createdAt": "2026-07-13T20:31:58Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-17T13:35:13Z"
         },
         {
@@ -1155,7 +2880,9 @@
           "title": "fix(security): prevent managed file path traversal",
           "url": "https://github.com/xvirobotics/metabot/pull/333",
           "author": "nateEc",
+          "createdAt": "2026-07-13T20:31:26Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-17T13:23:27Z"
         },
         {
@@ -1163,7 +2890,9 @@
           "title": "fix(skills): cap decompressed reference bundle size",
           "url": "https://github.com/xvirobotics/metabot/pull/332",
           "author": "nateEc",
+          "createdAt": "2026-07-13T20:29:44Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-17T13:26:59Z"
         },
         {
@@ -1171,10 +2900,169 @@
           "title": "fix(chat): enforce two-party direct-message invariant",
           "url": "https://github.com/xvirobotics/metabot/pull/331",
           "author": "nateEc",
+          "createdAt": "2026-07-13T20:28:05Z",
           "state": "closed",
+          "isDraft": false,
           "mergedAt": "2026-07-17T13:31:01Z"
         }
       ]
+    },
+    {
+      "name": "Voice Pro",
+      "repo": "abus-aikorea/voice-pro",
+      "focus": "CPU setup & translation support",
+      "accent": "#F4C965",
+      "asset": "voice-pro",
+      "merged": 0,
+      "open": 4,
+      "drafts": 0,
+      "totalAuthored": 10,
+      "sourceQuery": "https://github.com/abus-aikorea/voice-pro/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 108,
+          "title": "docs: add platform and language support matrix",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/108",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:39:08Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 107,
+          "title": "feat(docker): add a CPU container setup",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/107",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:36:51Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 106,
+          "title": "fix(installer): detect NVIDIA GPUs with nvidia-smi",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/106",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:34:35Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 105,
+          "title": "fix(tts): preserve subtitle durations when shifting lines",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/105",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:33:30Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 104,
+          "title": "fix(dubbing): preserve replacement audio past video length",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/104",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:31:51Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 103,
+          "title": "fix(demucs): surface separation failures before ffmpeg",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/103",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:30:25Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 102,
+          "title": "fix(azure): tolerate TranslatorCredential import changes",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/102",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:29:31Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 101,
+          "title": "fix(deps): keep pkg_resources available for ctranslate2",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/101",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:27:59Z",
+          "state": "open",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 100,
+          "title": "fix(installer): fail fast on unwritable install folders",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/100",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:26:33Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        },
+        {
+          "number": 99,
+          "title": "fix(installer): install Linux build prerequisites",
+          "url": "https://github.com/abus-aikorea/voice-pro/pull/99",
+          "author": "nateEc",
+          "createdAt": "2026-07-23T08:25:26Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": null
+        }
+      ]
+    },
+    {
+      "name": "Awesome DeepSeek Harness",
+      "repo": "0xsline/awesome-deepseek-harness",
+      "focus": "DSH Git Workbench listing",
+      "accent": "#9AB7F0",
+      "asset": "deepseek-harness",
+      "merged": 1,
+      "open": 0,
+      "drafts": 0,
+      "totalAuthored": 1,
+      "sourceQuery": "https://github.com/0xsline/awesome-deepseek-harness/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27",
+      "pullRequests": [
+        {
+          "number": 562,
+          "title": "docs: add nateEc/dsh-gitLens",
+          "url": "https://github.com/0xsline/awesome-deepseek-harness/pull/562",
+          "author": "nateEc",
+          "createdAt": "2026-09-03T12:05:15Z",
+          "state": "closed",
+          "isDraft": false,
+          "mergedAt": "2026-09-04T13:53:19Z"
+        }
+      ]
+    }
+  ],
+  "yearTotals": {
+    "totalAuthored": 298,
+    "merged": 100,
+    "open": 110,
+    "drafts": 21,
+    "closedUnmerged": 88
+  },
+  "closedOnlyRepositories": [
+    {
+      "repo": "anomalyco/opencode",
+      "closedUnmerged": 3,
+      "sourceQuery": "https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"
+    },
+    {
+      "repo": "sohzm/cheating-daddy",
+      "closedUnmerged": 5,
+      "sourceQuery": "https://github.com/sohzm/cheating-daddy/pulls?q=is%3Apr+author%3AnateEc+created%3A2026-01-01..2026-12-27"
     }
   ]
 }
